@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Check, TriangleAlert, Landmark, Phone, MessageCircle, Mail, Clock, ArrowUpRight } from "lucide-react";
+import { ArrowRight, Check, TriangleAlert, Landmark, Phone, MessageCircle, Mail, Clock, ArrowUpRight, MapPin } from "lucide-react";
 import HeroBeach from "./hero-beach";
 import CaliforniaMap from "./california-map";
 import RequestForm from "./request-form";
@@ -22,16 +22,16 @@ import { diagnosticEs } from "@/lib/i18n/shared";
  * components/public.tsx with lang="es". Content comes from config/content-es.ts.
  */
 export const spanishTitles: Record<string, string> = {
-  "/": "Electricista en San Luis Obispo y Santa Barbara", "/services": "Servicios eléctricos", "/about": "Sobre Pacific Plains Electric", "/contact": "Contáctenos", "/service-areas": "Áreas de servicio", "/request-service": "Solicitar servicio eléctrico", "/faq": "Preguntas frecuentes", "/privacy": "Aviso de privacidad", "/terms": "Términos del sitio web", "/accessibility": "Accesibilidad",
+  "/": "Electricista en el condado de Orange", "/services": "Servicios eléctricos", "/about": "Sobre Pacific Plains Electric", "/contact": "Contáctenos", "/service-areas": "Áreas de servicio", "/request-service": "Solicitar servicio eléctrico", "/faq": "Preguntas frecuentes", "/privacy": "Aviso de privacidad", "/terms": "Términos del sitio web", "/accessibility": "Accesibilidad",
 };
 const L = "es" as const;
 /** Kept for other modules that import it. */
 export function SpanishActions() { return <Actions lang={L} />; }
 const homeFaqs = [faqsEs[3], faqsEs[6], faqsEs[0], faqsEs[2]];
 const permitAuthorityEs = (a: NonNullable<ReturnType<typeof findArea>>) =>
-  a.kind === "community" ? "el Departamento de Planificación y Construcción del condado de San Luis Obispo" : `el departamento de construcción de la ciudad de ${a.name}`;
+  a.kind === "community" ? "el condado de Orange" : `el departamento de construcción de la ciudad de ${a.name}`;
 const settingEs = (a: NonNullable<ReturnType<typeof findArea>>) =>
-  countyOf(a) !== DEFAULT_COUNTY ? "Condado de Santa Barbara" : a.setting === "coastal" ? "Costa" : a.setting === "inland" ? "Norte del condado" : "Centro y sur del condado";
+  countyOf(a) !== DEFAULT_COUNTY ? countyOf(a) : a.setting === "coastal" ? "Costa" : a.setting === "inland" ? "Norte del condado" : "Centro del condado";
 
 export function SpanishPage({ path, service }: { path: string; service?: string }) {
   if (path === "/accessibility") return <AccessibilityContent spanish />;
@@ -39,15 +39,15 @@ export function SpanishPage({ path, service }: { path: string; service?: string 
     <section className="hero hero-with-beach"><HeroBeach spanish /><div className="container hero-content">
       <span className="eyebrow">Contratista eléctrico con licencia · {business.license}</span>
       <h1>¿Necesita un electricista?<br />Podemos ayudarle.</h1>
-      <p className="lede">Reparaciones eléctricas, diagnóstico de problemas, mejoras de paneles, cargadores para vehículos eléctricos y más en los condados de San Luis Obispo y Santa Barbara.</p>
+      <p className="lede">Reparaciones eléctricas, diagnóstico de problemas, mejoras de paneles, cargadores para vehículos eléctricos y más en el condado de Orange.</p>
       <Actions lang={L} />
       <p className="hero-meta">Propietario: {business.owner} · Visita de diagnóstico de $180, acreditada a reparaciones posteriores aprobadas que cumplan los requisitos.</p>
     </div></section>
     <section className="section container home-services"><SectionHead eyebrow="Servicios eléctricos" title="¿Con qué necesita ayuda?" link={{ label: "Ver todos los servicios", href: "/es/services" }} /><ServiceChoices lang={L} /></section>
     <section className="section container"><SectionHead eyebrow="Tres pasos sencillos" title="Cómo funciona" /><ProcessSteps lang={L} /></section>
     <Diagnostic lang={L} />
-    <section className="section container"><SectionHead eyebrow="Áreas de servicio" title="Al servicio de la Costa Central" link={{ label: "Todas las áreas de servicio", href: "/es/service-areas" }} />
-      <p>Servicios eléctricos en los condados de San Luis Obispo y Santa Barbara. Contáctenos para confirmar la cobertura de su dirección.</p>
+    <section className="section container"><SectionHead eyebrow="Áreas de servicio" title="Al servicio del condado de Orange" link={{ label: "Todas las áreas de servicio", href: "/es/service-areas" }} />
+      <p>Servicios eléctricos en el condado de Orange. Contáctenos para confirmar la cobertura de su dirección.</p>
       <AreaLinks lang={L} /><CoverageCheck spanish /></section>
     <OwnerSection lang={L} />
     <Reviews lang={L} />
@@ -65,11 +65,11 @@ export function SpanishPage({ path, service }: { path: string; service?: string 
     </>;
   }
   if (path === "/services") return <>
-    <PageHero lang={L} eyebrow="Servicios" title="Servicios eléctricos en los condados de San Luis Obispo y Santa Barbara" description={`${business.name} ofrece servicios eléctricos residenciales y comerciales en los condados de San Luis Obispo y Santa Barbara. Elija un servicio para solicitarlo o lea primero los detalles.`} />
+    <PageHero lang={L} eyebrow="Servicios" title="Servicios eléctricos en el condado de Orange" description={`${business.name} ofrece servicios eléctricos residenciales y comerciales en el condado de Orange. Elija un servicio para solicitarlo o lea primero los detalles.`} />
     <section className="section container"><h2>¿Con qué necesita ayuda?</h2><ServiceChoices lang={L} />
       <details className="service-catalogue"><summary>Ver todos los servicios eléctricos</summary><ServiceGrid lang={L} /></details></section>
     <Diagnostic lang={L} />
-    <section className="section container"><h2>Dónde trabajamos</h2><p className="lede">Todos los servicios están disponibles en los condados de San Luis Obispo y Santa Barbara. <Link href="/es/service-areas">Ver todas las áreas de servicio</Link>.</p><AreaLinks lang={L} /></section>
+    <section className="section container"><h2>Dónde trabajamos</h2><p className="lede">Todos los servicios están disponibles en el condado de Orange. <Link href="/es/service-areas">Ver todas las áreas de servicio</Link>.</p><AreaLinks lang={L} /></section>
     <ContactCTA lang={L} />
   </>;
   if (path.startsWith("/services/")) {
@@ -98,14 +98,14 @@ export function SpanishPage({ path, service }: { path: string; service?: string 
       </section>
       <section className="section band"><div className="container"><span className="eyebrow">Qué esperar</span><h2>Cómo funciona</h2><ProcessSteps lang={L} /></div></section>
       <section className="section container"><span className="eyebrow">Área de servicio</span><h2>Dónde ofrecemos {name.toLowerCase()}</h2>
-        <p className="lede">{business.name} atiende a clientes {s.audience === "Commercial" ? "comerciales" : s.audience === "Residential" ? "residenciales" : "residenciales y comerciales"} en los condados de San Luis Obispo y Santa Barbara, incluidos:</p><AreaLinks lang={L} /></section>
+        <p className="lede">{business.name} atiende a clientes {s.audience === "Commercial" ? "comerciales" : s.audience === "Residential" ? "residenciales" : "residenciales y comerciales"} en el condado de Orange, incluidos:</p><AreaLinks lang={L} /></section>
       {es.faqs.length > 0 && <section className="section container faq-grid"><div className="section-head"><div><span className="eyebrow">Preguntas frecuentes</span><h2>Preguntas sobre {name.toLowerCase()}</h2></div></div><FaqList items={es.faqs} lang={L} /></section>}
       {related.length > 0 && <section className="section container"><h2 className="subhead">Servicios relacionados</h2><ul className="related">{related.map((o) => <li key={o.slug}><Link href={"/es/services/" + o.slug}>{serviceName(L, o.slug, o.name)}</Link></li>)}</ul></section>}
       <ContactCTA lang={L} />
     </>;
   }
   if (path === "/about") return <>
-    <PageHero lang={L} eyebrow="Nosotros" title={spanishTitles[path]} description="Pacific Plains Electric, propiedad de Nicholas Kane, ofrece servicios eléctricos residenciales y comerciales en la Costa Central de California." />
+    <PageHero lang={L} eyebrow="Nosotros" title={spanishTitles[path]} description="Pacific Plains Electric, propiedad de Nicholas Kane, ofrece servicios eléctricos residenciales y comerciales en el condado de Orange, California." />
     <OwnerSection lang={L} aboutLink={false} />
     <section className="container"><Facts lang={L} /></section>
     <section className="section container"><div className="prose">
@@ -113,7 +113,7 @@ export function SpanishPage({ path, service }: { path: string; service?: string 
       <p>{business.name} es un contratista eléctrico con licencia en California, {business.license}, propiedad de {business.owner}. La empresa se encarga del diagnóstico y reparación eléctrica, mejoras de paneles, instalación de cargadores para vehículos eléctricos, iluminación, circuitos dedicados, cableado para remodelaciones y construcciones nuevas, y trabajo eléctrico comercial.</p>
       <ul className="related">{listedServices.map((s) => <li key={s.slug}><Link href={"/es/services/" + s.slug}>{serviceName(L, s.slug, s.name)}</Link></li>)}</ul>
       <h2>Dónde trabajamos</h2>
-      <p>Atendemos hogares y negocios en los condados de San Luis Obispo y Santa Barbara, incluidos {publishedAreas.slice(0, -1).map((a) => a.name).join(", ")} y {publishedAreas.at(-1)!.name}. Vamos a su domicilio; no tenemos local abierto al público. <Link href="/es/service-areas">Ver áreas de servicio</Link>.</p>
+      <p>Atendemos hogares y negocios en el condado de Orange, incluidos {publishedAreas.slice(0, -1).map((a) => a.name).join(", ")} y {publishedAreas.at(-1)!.name}. Vamos a su domicilio; no tenemos local abierto al público. <Link href="/es/service-areas">Ver áreas de servicio</Link>.</p>
       <h2>Cómo trabajamos</h2>
       <p>La visita de diagnóstico cuesta ${business.diagnosticPrice}. {diagnosticEs} El trabajo nuevo se presupuesta antes de empezar, y las preguntas llegan directamente al propietario.</p>
       <h2>Cómo comunicarse</h2>
@@ -128,6 +128,7 @@ export function SpanishPage({ path, service }: { path: string; service?: string 
         <li className="contact-item"><Phone size={22} aria-hidden="true" /><div><span className="contact-label">Hable con nosotros</span><a className="contact-value large" href={business.workPhone.tel}>Llamar al {business.workPhone.display}</a><small>Un asistente automatizado contesta las 24 horas. Las visitas son con cita.</small></div></li>
         <li className="contact-item"><MessageCircle size={22} aria-hidden="true" /><div><span className="contact-label">¿Tiene una pregunta rápida?</span><p>Envíenos un mensaje de texto con lo que necesita.</p><a className="button outline" href={business.workPhone.sms}>Enviar un mensaje</a></div></li>
         <li className="contact-item"><Mail size={22} aria-hidden="true" /><div><span className="contact-label">Correo electrónico</span><a className="contact-value" href={"mailto:" + business.email}>{business.email}</a></div></li>
+        <li className="contact-item"><MapPin size={22} aria-hidden="true" /><div><span className="contact-label">Dirección comercial</span><address className="contact-value">{business.address.street}<br />{business.address.city}, {business.address.region} {business.address.postalCode}</address><small>Dirección postal. Vamos a su domicilio para cada trabajo.</small></div></li>
         <li className="contact-item"><Clock size={22} aria-hidden="true" /><div><span className="contact-label">Horario</span><span className="contact-value">7:00 a. m. a 5:00 p. m., hora del Pacífico</span><small>Los días de cita se confirman individualmente.</small></div></li>
       </ul>
       <h2>¿Prefiere enviar los detalles en línea?</h2>
@@ -136,20 +137,20 @@ export function SpanishPage({ path, service }: { path: string; service?: string 
     </div>
     <div className="map-panel">
       <CaliforniaMap spanish />
-      <h2>Condados de San Luis Obispo y Santa Barbara</h2>
+      <h2>Condado de Orange</h2>
       <p className="map-legend"><span /> Nuestra área de servicio</p>
       <p className="legal-note">Vamos a su domicilio. No tenemos local abierto al público.</p>
-      <a className="text-link" href="https://www.google.com/maps/search/San+Luis+Obispo+County+California" target="_blank" rel="noreferrer">Abrir en Google Maps <ArrowUpRight size={16} aria-hidden="true" /></a>
+      <a className="text-link" href="https://www.google.com/maps/search/Orange+County+California" target="_blank" rel="noreferrer">Abrir en Google Maps <ArrowUpRight size={16} aria-hidden="true" /></a>
     </div></section>
   </>;
   if (path === "/service-areas") return <>
-    <PageHero lang={L} eyebrow="Áreas de servicio" title="Al servicio de los condados de San Luis Obispo y Santa Barbara" description={`${business.name} ofrece servicios eléctricos residenciales y comerciales en los condados de San Luis Obispo y Santa Barbara. Vamos a su domicilio; no tenemos local abierto al público.`} />
+    <PageHero lang={L} eyebrow="Áreas de servicio" title="Al servicio del condado de Orange" description={`${business.name} ofrece servicios eléctricos residenciales y comerciales en el condado de Orange. Vamos a su domicilio; no tenemos local abierto al público.`} />
     <section className="section container two-column"><div>
       <h2>Comunidades que atendemos</h2>
       <ul className="area-cards">{publishedAreas.map((a) => <li key={a.slug}><Link className="area-card" href={"/es/service-areas/" + a.slug}><strong>{a.name}</strong><span>{settingEs(a)}{a.kind === "community" ? " · zona no incorporada" : ""}</span><ArrowRight size={16} aria-hidden="true" /></Link></li>)}</ul>
-      <p>¿No ve su ciudad? Trabajamos en todos los condados de San Luis Obispo y Santa Barbara. <Link className="inline-link" href="/es/contact">Contáctenos</Link> para confirmar el servicio en su dirección.</p>
+      <p>¿No ve su ciudad? Trabajamos en todo el condado de Orange. <Link className="inline-link" href="/es/contact">Contáctenos</Link> para confirmar el servicio en su dirección.</p>
     </div>
-    <div className="map-panel"><CaliforniaMap spanish /><h2>Condados de San Luis Obispo y Santa Barbara</h2><p className="map-legend"><span /> Nuestra área de servicio</p></div></section>
+    <div className="map-panel"><CaliforniaMap spanish /><h2>Condado de Orange</h2><p className="map-legend"><span /> Nuestra área de servicio</p></div></section>
     <section className="section container"><CoverageCheck spanish /></section>
     <ContactCTA lang={L} />
   </>;
@@ -160,9 +161,9 @@ export function SpanishPage({ path, service }: { path: string; service?: string 
     const nearby = a.nearby.map(findArea).filter((x) => x !== undefined);
     const linked = nearby.length ? nearby : publishedAreas.filter((x) => x.slug !== a.slug);
     const authority = permitAuthorityEs(a);
-    const county = countyOf(a) === DEFAULT_COUNTY ? "el condado de San Luis Obispo" : "el condado de Santa Barbara";
+    const county = countyOf(a) === DEFAULT_COUNTY ? "el condado de Orange" : countyOf(a);
     const faqs = [
-      { q: `¿${business.name} ofrece servicio en ${a.name}?`, a: `Sí. ${a.name}, en ${county}, forma parte de nuestra área de servicio. Vamos a su domicilio; no tenemos oficina en ${a.name}. Contáctenos para confirmar el servicio en su dirección.` },
+      { q: `¿${business.name} ofrece servicio en ${a.name}?`, a: `Sí. ${a.name}, en ${county}, forma parte de nuestra área de servicio. Vamos a su domicilio. Contáctenos para confirmar el servicio en su dirección.` },
       { q: `¿Quién emite los permisos eléctricos en ${a.name}?`, a: a.kind === "community" ? `${a.name} es una zona no incorporada, así que los permisos los emite ${authority}.` : `Los permisos para trabajos en ${a.name} los emite ${authority}.` },
       { q: `¿Cuánto cuesta una visita de diagnóstico en ${a.name}?`, a: `La visita de diagnóstico cuesta $${business.diagnosticPrice}, lo mismo en toda nuestra área de servicio. ${diagnosticEs}` },
     ];

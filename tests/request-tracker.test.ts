@@ -11,13 +11,13 @@ const row = (id: string, status: string, minutesAgo: number, payload: TrackedReq
   payload,
 });
 const maria = row("3f2a9c1b-0000-4000-8000-000000000001", "received", 1, {
-  firstName: "María José", lastName: "López", phone: "(805) 555-0100", email: "maria@example.invalid", city: "Arroyo Grande", service: "lighting",
+  firstName: "María José", lastName: "López", phone: "(805) 555-0100", email: "maria@example.invalid", city: "Tustin", service: "lighting",
 });
 const sam = row("a1b2c3d4-0000-4000-8000-000000000002", "reviewed", 2, {
-  firstName: "Sam", lastName: "Rivera", phone: "805.555.0199", email: "", city: "Santa Maria", service: "panel-upgrades",
+  firstName: "Sam", lastName: "Rivera", phone: "805.555.0199", email: "", city: "Santa Ana", service: "panel-upgrades",
 });
 const lee = row("ffee0011-0000-4000-8000-000000000003", "synced", 3, {
-  firstName: "Lee", lastName: "Chen", phone: "+1 805 555 0123", email: "lee@example.invalid", city: "Nipomo", service: "ev-charger-installation",
+  firstName: "Lee", lastName: "Chen", phone: "+1 805 555 0123", email: "lee@example.invalid", city: "Anaheim", service: "ev-charger-installation",
 });
 const rows = [maria, sam, lee];
 
@@ -42,9 +42,9 @@ test("search finds a request by name, email, city or service, ignoring case and 
   const ids = (q: string) => rows.filter((r) => matchesQuery(r, q)).map((r) => r.id);
   assert.deepEqual(ids("jose lopez"), [maria.id]);
   assert.deepEqual(ids("MARÍA JOSÉ"), [maria.id]);
-  assert.deepEqual(ids("maria"), [maria.id, sam.id]); // Sam lives in Santa Maria
+  assert.deepEqual(ids("maria"), [maria.id]);
   assert.deepEqual(ids("lee@example"), [lee.id]);
-  assert.deepEqual(ids("santa maria"), [sam.id]);
+  assert.deepEqual(ids("santa ana"), [sam.id]);
   assert.deepEqual(ids("panel"), [sam.id]);
   assert.deepEqual(ids("rivera chen"), []);
   assert.deepEqual(ids("   "), rows.map((r) => r.id));

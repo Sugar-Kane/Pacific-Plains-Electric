@@ -9,7 +9,7 @@ const disclosure = { smsDisclosure: "I agree to receive transactional text messa
 const input = (overrides: Record<string, unknown> = {}) =>
   requestSchema.parse({
     idempotencyKey: crypto.randomUUID(), firstName: "Test", lastName: "Customer", phone: "8055550100", email: "",
-    address: "1 Test St", city: "Testville", postalCode: "93401", service: "panel-upgrades", description: "Breaker trips",
+    address: "1 Test St", city: "Testville", postalCode: "92869", service: "panel-upgrades", description: "Breaker trips",
     preferredTimes: "Mornings", contactMethod: "text", transactionalConsent: true, smsConsent: true, website: "",
     ...overrides,
   });

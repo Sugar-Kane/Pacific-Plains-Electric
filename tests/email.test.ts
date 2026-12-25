@@ -50,7 +50,7 @@ test("email exhausts bounded failures without throwing", async () => {
   assert.equal(f.calls.length, 3);
 });
 test("short request email includes phone fallback and approved diagnostic policy", () => {
-  const input = requestSchema.parse({ idempotencyKey: crypto.randomUUID(), firstName: "Test\nCustomer", lastName: "Person", phone: "8055550100", email: "", address: "", city: "", postalCode: "93401", service: "other", description: "", preferredTimes: "", contactMethod: "phone", transactionalConsent: true, smsConsent: false, website: "" });
+  const input = requestSchema.parse({ idempotencyKey: crypto.randomUUID(), firstName: "Test\nCustomer", lastName: "Person", phone: "8055550100", email: "", address: "", city: "", postalCode: "92869", service: "other", description: "", preferredTimes: "", contactMethod: "phone", transactionalConsent: true, smsConsent: false, website: "" });
   const result = buildRequestEmail(input, "synthetic-reference");
   assert.doesNotMatch(result.subject, /[\r\n]/);
   assert.match(result.text, /Email: Not provided/);
@@ -59,7 +59,7 @@ test("short request email includes phone fallback and approved diagnostic policy
   assert.match(result.text, /not a confirmed appointment/);
 });
 test("request email shows the same short reference number the customer sees", () => {
-  const input = requestSchema.parse({ idempotencyKey: crypto.randomUUID(), firstName: "Test", lastName: "Person", phone: "8055550100", email: "", address: "", city: "", postalCode: "93401", service: "other", description: "", preferredTimes: "", contactMethod: "phone", transactionalConsent: true, smsConsent: false, website: "" });
+  const input = requestSchema.parse({ idempotencyKey: crypto.randomUUID(), firstName: "Test", lastName: "Person", phone: "8055550100", email: "", address: "", city: "", postalCode: "92869", service: "other", description: "", preferredTimes: "", contactMethod: "phone", transactionalConsent: true, smsConsent: false, website: "" });
   const result = buildRequestEmail(input, "3f2a9c1b-0000-4000-8000-000000000001");
   assert.match(result.text, /^Reference: 3F2A9C1B$/m);
 });

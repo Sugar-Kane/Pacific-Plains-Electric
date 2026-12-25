@@ -33,8 +33,8 @@ await sharp(squareIcon(512, 96)).png().toFile("public/brand/icon-512.png");
 await sharp(squareIcon(192, 36)).png().toFile("public/brand/icon-192.png");
 await sharp(squareIcon(180, 30)).png().toFile("public/brand/apple-touch-icon.png");
 
-// Social image: the Central Coast landscape with the business name and area.
-const landscape = await sharp("public/images/central-coast.webp")
+// Social image: the Huntington Beach photo with the business name and area.
+const landscape = await sharp("public/images/huntington-beach.webp")
   .resize(1200, 630, { fit: "cover", position: "centre" })
   .toBuffer();
 const overlay = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
@@ -46,7 +46,7 @@ const overlay = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="1200
   <rect width="1200" height="630" fill="url(#g)"/>
   <svg x="72" y="150" width="88" height="88" viewBox="0 0 64 64">${mark(FOREST, 3)}</svg>
   <text x="72" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="64" font-weight="700" fill="#1f2421">Pacific Plains Electric</text>
-  <text x="72" y="390" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" fill="#1f2421">Electrician serving San Luis Obispo County</text>
+  <text x="72" y="390" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" fill="#1f2421">Electrician serving Orange County</text>
   <text x="72" y="450" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#585d55">Licensed contractor · CSLB #1162180 · (805) 626-7761</text>
 </svg>`);
 await sharp(landscape)

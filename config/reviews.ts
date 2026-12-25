@@ -9,7 +9,7 @@
 export type Review = {
   quote: string;
   name: string; // as the customer wants it shown, e.g. "Maria G."
-  area?: string; // e.g. "Arroyo Grande"
+  area?: string; // e.g. "Anaheim"
   service?: string;
   source: "Google" | "Yelp" | "Direct";
   url?: string; // link to the public review, if there is one

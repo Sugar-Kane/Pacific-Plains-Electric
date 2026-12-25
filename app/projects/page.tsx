@@ -8,7 +8,7 @@ export async function generateMetadata() {
   const posts = await getContent("project");
   return meta(
     "Electrical Projects",
-    "Completed electrical projects from Pacific Plains Electric in San Luis Obispo County: panel upgrades, EV chargers, lighting, and remodel wiring.",
+    "Completed electrical projects from Pacific Plains Electric in Orange County: panel upgrades, EV chargers, lighting, and remodel wiring.",
     "/projects",
     { noindex: posts.length === 0 },
   );

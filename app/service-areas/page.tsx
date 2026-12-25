@@ -14,8 +14,8 @@ import {
 } from "@/lib/seo";
 
 export const metadata = meta(
-  "Service Areas | Electrician in San Luis Obispo County",
-  "Pacific Plains Electric serves homes and businesses across San Luis Obispo and Santa Barbara counties, including San Luis Obispo, Arroyo Grande, and Nipomo.",
+  "Service Areas | Electrician in Orange County",
+  "Pacific Plains Electric serves homes and businesses across Orange County, including Orange, Anaheim, Santa Ana, Irvine, and Huntington Beach.",
   "/service-areas",
   { absolute: true },
 );
@@ -31,8 +31,8 @@ export default function Page() {
       />
       <PageHero
         eyebrow="Service areas"
-        title="Serving San Luis Obispo and Santa Barbara counties"
-        description={`${business.name} provides residential and commercial electrical services throughout San Luis Obispo and Santa Barbara counties. We come to you; there is no public storefront.`}
+        title="Serving Orange County"
+        description={`${business.name} provides residential and commercial electrical services throughout Orange County. We come to you; there is no public storefront.`}
       />
       <section className="section container two-column">
         <div>
@@ -49,7 +49,7 @@ export default function Page() {
                         ? "Coastal"
                         : a.setting === "inland"
                           ? "North County"
-                          : "Central and South County"}
+                          : "Central County"}
                     {a.kind === "community" ? " · unincorporated" : ""}
                   </span>
                   <ArrowRight size={16} aria-hidden="true" />
@@ -58,8 +58,7 @@ export default function Page() {
             ))}
           </ul>
           <p>
-            Don’t see your town? We work throughout San Luis Obispo and Santa
-            Barbara counties.{" "}
+            Don’t see your town? We work throughout Orange County.{" "}
             <Link className="inline-link" href="/contact">
               Contact us
             </Link>{" "}
@@ -68,7 +67,7 @@ export default function Page() {
         </div>
         <div className="map-panel">
           <CaliforniaMap />
-          <h2>San Luis Obispo and Santa Barbara counties</h2>
+          <h2>Orange County</h2>
           <p className="map-legend">
             <span /> Our service area
           </p>

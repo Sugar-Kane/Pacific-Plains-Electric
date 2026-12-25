@@ -316,8 +316,8 @@ export function OwnerSection({ aboutLink = true, lang = "en" }: { aboutLink?: bo
       <div>
         <p className="lede">
           {pick(lang,
-            "Pacific Plains Electric is a locally owned contractor serving homes, businesses, and property managers across San Luis Obispo and Santa Barbara counties. Questions about repairs, installations, and estimates go straight to Nicholas, the owner.",
-            "Pacific Plains Electric es un contratista local que atiende hogares, negocios y administradores de propiedades en los condados de San Luis Obispo y Santa Barbara. Las preguntas sobre reparaciones, instalaciones y presupuestos llegan directamente a Nicholas, el propietario.")}
+            "Pacific Plains Electric is a locally owned contractor serving homes, businesses, and property managers across Orange County. Questions about repairs, installations, and estimates go straight to Nicholas, the owner.",
+            "Pacific Plains Electric es un contratista local que atiende hogares, negocios y administradores de propiedades en el condado de Orange. Las preguntas sobre reparaciones, instalaciones y presupuestos llegan directamente a Nicholas, el propietario.")}
         </p>
         <div className="link-stack">
           <a className="text-link" href={"mailto:" + business.email}>
@@ -357,7 +357,7 @@ export function Facts({ lang = "en" }: { lang?: Lang }) {
       <li>
         <MapPin size={24} aria-hidden="true" />
         <div>
-          <strong>{pick(lang, "Serving San Luis Obispo and Santa Barbara counties", "Al servicio de los condados de San Luis Obispo y Santa Barbara")}</strong>
+          <strong>{pick(lang, "Serving Orange County", "Al servicio del condado de Orange")}</strong>
           <span>{pick(lang, "Homes and businesses across both counties", "Hogares y negocios en ambos condados")}</span>
         </div>
       </li>

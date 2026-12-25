@@ -13,8 +13,8 @@ const request = {
   phone: "8055550100",
   email: "test@example.invalid",
   address: "100 Test Street",
-  city: "San Luis Obispo",
-  postalCode: "93401",
+  city: "Orange",
+  postalCode: "92869",
   service: "troubleshooting",
   description: "This is a synthetic test only.",
   preferredTimes: "",
@@ -110,11 +110,11 @@ test("short inquiries accept city or ZIP without email, address, or description"
     description: "",
     contactMethod: "phone",
     city: "",
-    postalCode: "93401",
+    postalCode: "92869",
   };
   assert.ok(requestSchema.safeParse(minimal).success);
   assert.ok(
-    requestSchema.safeParse({ ...minimal, city: "Nipomo", postalCode: "" })
+    requestSchema.safeParse({ ...minimal, city: "Anaheim", postalCode: "" })
       .success,
   );
   for (const patch of [
@@ -133,7 +133,7 @@ test("short inquiries accept city or ZIP without email, address, or description"
 test("all authorized ZIPs are recognized, with ZIP+4 and boundary handling", async () => {
   const { servedZips, crossCountyZips, coverageMessage } =
     await import("../config/coverage");
-  assert.equal(servedZips.length, 78);
+  assert.equal(servedZips.length, 146);
   for (const zip of servedZips) {
     assert.match(zip, /^\d{5}$/);
     assert.match(
@@ -142,7 +142,10 @@ test("all authorized ZIPs are recognized, with ZIP+4 and boundary handling", asy
     );
     assert.equal(coverageMessage(zip), coverageMessage(zip + "-1234"));
   }
-  assert.ok(crossCountyZips.includes("93252"));
+  assert.ok(crossCountyZips.includes("90631"));
+  // The business's own ZIP is covered; the former San Luis Obispo service area is not.
+  assert.match(coverageMessage("92869"), /coverage area/);
+  assert.match(coverageMessage("93401"), /not on our Orange County list/);
   assert.match(coverageMessage("10001"), /still send a request/);
 });
 

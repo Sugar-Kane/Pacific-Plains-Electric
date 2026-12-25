@@ -168,7 +168,7 @@ test("service links carry the selected service into the request", async ({
 });
 async function fillInquiry(
   page: import("@playwright/test").Page,
-  location = "93401",
+  location = "92869",
 ) {
   await page.locator("#contactMethod").selectOption("phone");
   await page.locator("#firstName").fill("Test");
@@ -270,11 +270,11 @@ test("county ZIP checks, border ZIP and unknown ZIP never block inquiry", async 
   page,
 }) => {
   await page.goto("/request-service");
-  for (const zip of ["93401", "93458", "93117", "93199", "93483"]) {
+  for (const zip of ["92869", "92801", "92618", "92660", "92899"]) {
     await page.locator("#location").fill(zip);
     await expect(page.locator("#coverage-note")).toContainText("coverage area");
   }
-  await page.locator("#location").fill("93252");
+  await page.locator("#location").fill("90631");
   await expect(page.locator("#coverage-note")).toContainText(
     "part of our service area",
   );
@@ -309,7 +309,7 @@ test("diagnostic policy, example, mobile actions and guide are preserved", async
     "/faq",
     "/terms",
     "/request-service",
-    "/service-areas/nipomo",
+    "/service-areas/anaheim",
   ]) {
     await page.goto(path);
     await expect(page.locator("main")).toContainText(
@@ -349,12 +349,14 @@ test("private routes and unsafe submissions fail closed", async ({
   const map = await request.get("/sitemap.xml");
   const mapText = await map.text();
   expect(mapText).not.toContain("/admin");
-  expect(mapText).toContain("/service-areas/nipomo");
+  expect(mapText).toContain("/service-areas/anaheim");
+  expect(mapText).not.toContain("/service-areas/nipomo");
   const llms = await request.get("/llms.txt");
   expect(llms.status()).toBe(200);
   expect(await llms.text()).toContain(
-    "electrical contractor serving San Luis Obispo and Santa Barbara counties",
+    "electrical contractor serving Orange County, California",
   );
+  expect(await (await request.get("/llms.txt")).text()).toContain("402 South Earlham Street, Orange, CA 92869");
   const robot = await request.get("/robots.txt");
   expect(await robot.text()).toContain("/appointment/");
   const home = await request.get("/");
@@ -502,4 +504,18 @@ test("every new page starts at the top, without a smooth scroll back up", async 
     await page.waitForTimeout(100);
     expect(await page.evaluate(() => scrollY), `${from} → ${page.url()}`).toBe(0);
   }
+});
+
+test("the business address and Orange County service area are shown", async ({ page }) => {
+  await page.goto("/contact");
+  await expect(page.locator("main address")).toContainText("402 South Earlham Street");
+  await expect(page.locator("main address")).toContainText("Orange, CA 92869");
+  await expect(page.locator("footer address")).toContainText("402 South Earlham Street, Orange, CA 92869");
+  await expect(page.locator('[data-county="orange"]')).toHaveCount(1);
+  await page.goto("/service-areas");
+  await expect(page.locator("main")).toContainText("Orange County");
+  await expect(page.locator("main")).not.toContainText("San Luis Obispo");
+  await expect(page.locator('main a[href="/service-areas/huntington-beach"]').first()).toBeVisible();
+  await page.goto("/es/contact");
+  await expect(page.locator("main address")).toContainText("Orange, CA 92869");
 });

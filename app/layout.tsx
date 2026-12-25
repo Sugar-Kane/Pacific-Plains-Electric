@@ -20,7 +20,7 @@ const arimo = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(business.siteUrl),
   title: {
-    default: "Pacific Plains Electric | San Luis Obispo County Electrician",
+    default: "Pacific Plains Electric | Orange County Electrician",
     template: "%s | Pacific Plains Electric",
   },
   description: business.description,

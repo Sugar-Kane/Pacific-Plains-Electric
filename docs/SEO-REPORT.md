@@ -2,13 +2,13 @@
 
 # Pacific Plains Electric: local SEO and AI-search report
 
-Scope: make Pacific Plains Electric unmistakable to Google, Bing, Apple, and AI search tools as **an electrical contractor serving San Luis Obispo County, California**. No invented facts: anything unknown is a `TODO(owner)` in code and is left off the site until confirmed.
+Scope: make Pacific Plains Electric unmistakable to Google, Bing, Apple, and AI search tools as **an electrical contractor based in Orange, California, serving Orange County** (updated December 2026; the site previously covered San Luis Obispo and Santa Barbara counties). No invented facts: anything unknown is a `TODO(owner)` in code and is left off the site until confirmed.
 
 ## 1. Changes implemented
 
 - **One business entity, everywhere.** `config/business.ts` holds the name, description, phone numbers, email, hours, license, service area, logo, and the profile and review links. The pages, footer, structured data, and `llms.txt` all read from it, so NAP details can't drift.
 - **Structured-data graph.** Every page carries the `Electrician` entity (`https://www.pacificplainselectric.com/#business`) and a `WebSite` entity. Pages add `Service`, `BreadcrumbList`, `FAQPage`, `Article`, `AboutPage`, and `ContactPage` nodes that reference the business by `@id`.
-- **Homepage:** H1 "Electrician serving San Luis Obispo County", a factual first paragraph, call / text / online-form actions, trust facts (license, $180 diagnostic, service area, hours), a services overview, a service-areas section, the scroll story, the owner, reviews (hidden until real ones exist), FAQ, and a call to action.
+- **Homepage:** H1 "Need an Electrician? We Can Help." with Orange County in the first paragraph, a factual first paragraph, call / text / online-form actions, trust facts (license, $180 diagnostic, service area, hours), a services overview, a service-areas section, the scroll story, the owner, reviews (hidden until real ones exist), FAQ, and a call to action.
 - **Services:** 13 service pages, each with an overview, common reasons, warning signs where relevant, what we do, a process, the service area, FAQs, related services, and Service + FAQ + Breadcrumb schema.
 - **Service areas:** a hub plus 9 community pages with local content (who issues permits, coastal vs. inland conditions, housing considerations), the services most requested there, links to nearby communities, and local FAQs.
 - **Guides:** 4 new guides and 3 updated ones, with Article schema and links to related services.
@@ -26,7 +26,7 @@ Changed: `config/business.ts`, `config/content.ts`, `lib/seo/index.tsx`, `app/la
 
 ## 3. New pages
 
-- Service areas: `/service-areas`, plus `/service-areas/` `san-luis-obispo`, `nipomo`, `arroyo-grande`, `grover-beach`, `pismo-beach`, `avila-beach`, `morro-bay`, `atascadero`, `paso-robles`
+- Service areas: `/service-areas`, plus `/service-areas/` `orange`, `villa-park`, `anaheim`, `santa-ana`, `tustin`, `irvine`, `fullerton`, `yorba-linda`, `huntington-beach`, `newport-beach`
 - Services: `/services/residential-electrical`, `/services/outlet-switch-installation`, `/services/dedicated-circuits`, `/services/remodel-electrical`
 - Guides: `/blog/why-does-my-breaker-keep-tripping`, `/blog/100-amp-vs-200-amp-service`, `/blog/can-my-panel-support-an-ev-charger`, `/blog/gfci-vs-afci-protection`
 - `/llms.txt`, `/manifest.webmanifest`
@@ -52,12 +52,12 @@ New service pages send requests under an existing request category (`requestAs`)
 ## 6. Local SEO
 
 - The service area is stated the same way everywhere; community pages say "we come to you", with no fake offices.
-- Local, verifiable content: the incorporated cities have their own building departments; Nipomo and Avila Beach are unincorporated and permitted by the County; PG&E is the utility for most of the county; coastal salt-air corrosion; inland heat loads; rural outbuildings and wells.
+- Local, verifiable content: each city has its own building department; Southern California Edison is the utility for most of the county, and Anaheim has its own city-owned utility (Anaheim Public Utilities); coastal salt-air corrosion; inland heat loads; rural outbuildings and wells.
 - Links run both ways: service pages link to every community, community pages link to their relevant services and nearby communities, and the footer and header link the hub.
 
 ## 7. AI-search optimization
 
-- Plain factual sentences on the pages that AI tools quote: "Pacific Plains Electric is a licensed electrical contractor providing residential and commercial electrical services throughout San Luis Obispo County, California."
+- Plain factual sentences on the pages that AI tools quote: "Pacific Plains Electric is a licensed electrical contractor based in Orange, California, providing residential and commercial electrical services throughout Orange County."
 - `llms.txt` gives a concise, generated summary with key facts, pages, services, areas, and FAQs.
 - Question-and-answer content for the questions people ask assistants: Tesla Wall Connector, panel capacity, cost of a service call, and service area.
 
@@ -89,19 +89,19 @@ All of these are in `config/business.ts` unless noted:
 - **Business name:** exactly "Pacific Plains Electric". No keywords added.
 - **Primary category:** Electrician.
 - **Secondary categories:** only ones that are accurate. "Electrical installation service" and "Lighting contractor" fit the services offered; add "EV charging station contractor" only if that category appears and matches what you do. Do **not** use Handyman, TV mounting, or General contractor.
-- **Service area:** San Luis Obispo County, or the individual cities. Hide the street address (service-area business).
+- **Service area:** Orange County, or the individual cities. Business address: 402 South Earlham Street, Orange, CA 92869. If customers don't visit that address, Google's rules for service-area businesses say to hide it on the profile (the website can still show it).
 - **Phone:** (805) 626-7761. **Website:** https://www.pacificplainselectric.com.
 - **Appointment link:** https://www.pacificplainselectric.com/request-service
 - **Hours:** the real days, 7 AM–5 PM.
 - **Services:** add each service from the site with a one-line description.
-- **Description:** "Pacific Plains Electric is a licensed electrical contractor (CSLB #1162180) providing residential and commercial electrical services throughout San Luis Obispo County: troubleshooting and repair, panel upgrades, EV charger installation, lighting, dedicated circuits, and remodel wiring."
+- **Description:** "Pacific Plains Electric is a licensed electrical contractor (CSLB #1162180) providing residential and commercial electrical services throughout Orange County: troubleshooting and repair, panel upgrades, EV charger installation, lighting, dedicated circuits, and remodel wiring."
 - **Photos:** logo (`public/brand/logo-512.png`), a cover photo, real job photos (panels, chargers, lighting), and the truck and you on the job. Add new ones regularly.
 - **Reviews:** start the workflow in `docs/REVIEWS.md` and reply to every review.
 - **Search Console and Bing Webmaster Tools:** verify the domain and submit `https://www.pacificplainselectric.com/sitemap.xml` in both. Bing can import directly from Search Console.
 
 ## 11. Directory and listing corrections
 
-Use exactly: **Pacific Plains Electric · (805) 626-7761 · https://www.pacificplainselectric.com · nick@pacificplainselectric.com · serving San Luis Obispo County, CA · CSLB #1162180.** Primary category on every platform: **Electrician / Electrical contractor.**
+Use exactly: **Pacific Plains Electric · (805) 626-7761 · https://www.pacificplainselectric.com · nick@pacificplainselectric.com · 402 South Earlham Street, Orange, CA 92869 · serving Orange County, CA · CSLB #1162180.** Primary category on every platform: **Electrician / Electrical contractor.**
 
 | Platform | Action |
 |---|---|
@@ -114,7 +114,7 @@ Use exactly: **Pacific Plains Electric · (805) 626-7761 · https://www.pacificp
 | Nextdoor | Business page, category Electrician |
 | BBB | Only if you use it; same NAP |
 | CSLB | Make sure the license record's business name and phone match |
-| Chambers of commerce (SLO, Arroyo Grande, Paso Robles, etc.) | A listing gives a local backlink plus NAP consistency |
+| Chambers of commerce (Orange, Anaheim, Tustin, etc.) | A listing gives a local backlink plus NAP consistency |
 
 Flag and fix any profile that lists the business primarily as **handyman, TV mounting, or general repair**.
 

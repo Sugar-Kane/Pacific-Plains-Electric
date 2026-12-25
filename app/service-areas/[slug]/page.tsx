@@ -51,7 +51,7 @@ export default async function Page({ params }: Props) {
   const faqs = [
     {
       q: `Does ${business.name} serve ${a.name}?`,
-      a: `Yes. ${a.name}, in ${countyOf(a)}, is part of our service area. We come to you; there is no office in ${a.name}. Contact us to confirm service for your address.`,
+      a: `Yes. ${a.name}, in ${countyOf(a)}, is part of our service area. We come to you. Contact us to confirm service for your address.`,
     },
     {
       q: `Who issues electrical permits in ${a.name}?`,

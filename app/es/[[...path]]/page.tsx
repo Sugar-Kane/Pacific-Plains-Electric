@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!valid(path)) return {};
   const title = spanishTitles[path] || serviceNamesEs[path.split("/").at(-1)!] || "Electricista en " + publishedAreas.find(a => path === "/service-areas/" + a.slug)?.name;
   const slug = path.split("/").at(-1)!;
-  const description = (path.startsWith("/services/") && servicesEs[slug]?.metaDescription) || (path.startsWith("/service-areas/") && areasEs[slug]?.intro) || "Pacific Plains Electric: servicios eléctricos para hogares y negocios en San Luis Obispo y Santa Barbara. Diagnóstico de $180 con crédito para reparaciones posteriores aprobadas que cumplan los requisitos.";
+  const description = (path.startsWith("/services/") && servicesEs[slug]?.metaDescription) || (path.startsWith("/service-areas/") && areasEs[slug]?.intro) || "Pacific Plains Electric: servicios eléctricos para hogares y negocios en el condado de Orange. Diagnóstico de $180 con crédito para reparaciones posteriores aprobadas que cumplan los requisitos.";
   return { title, description, alternates: { canonical: spanishPath(path), languages: { en: path, es: spanishPath(path), "x-default": path } }, openGraph: { title, locale: "es_US", url: business.siteUrl + spanishPath(path) } };
 }
 export default async function Page({ params, searchParams }: Props) {

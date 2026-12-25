@@ -5,6 +5,7 @@ import {
   MessageCircle,
   ArrowRight,
   ArrowUpRight,
+  MapPin,
 } from "lucide-react";
 import Link from "next/link";
 import CaliforniaMap from "@/components/california-map";
@@ -19,7 +20,7 @@ import {
 } from "@/lib/seo";
 export const metadata = meta(
   "Contact",
-  "Contact Pacific Plains Electric, a licensed electrician in San Luis Obispo County. Call or text (805) 626-7761, email, or send a service request online.",
+  "Contact Pacific Plains Electric, a licensed electrician in Orange County. Call or text (805) 626-7761, email, or send a service request online.",
   "/contact",
 );
 export default function Page() {
@@ -77,6 +78,19 @@ export default function Page() {
               </div>
             </li>
             <li className="contact-item">
+              <MapPin size={22} aria-hidden="true" />
+              <div>
+                <span className="contact-label">Business address</span>
+                <address className="contact-value">
+                  {business.address.street}
+                  <br />
+                  {business.address.city}, {business.address.region}{" "}
+                  {business.address.postalCode}
+                </address>
+                <small>Mailing address. We come to you for every job.</small>
+              </div>
+            </li>
+            <li className="contact-item">
               <Clock size={22} aria-hidden="true" />
               <div>
                 <span className="contact-label">Hours</span>
@@ -95,7 +109,7 @@ export default function Page() {
         </div>
         <div className="map-panel">
           <CaliforniaMap />
-          <h2>San Luis Obispo and Santa Barbara counties</h2>
+          <h2>Orange County</h2>
           <p className="map-legend">
             <span /> Our service area
           </p>
@@ -104,7 +118,7 @@ export default function Page() {
           </p>
           <a
             className="text-link"
-            href="https://www.google.com/maps/search/San+Luis+Obispo+County+California"
+            href="https://www.google.com/maps/search/Orange+County+California"
             target="_blank"
             rel="noreferrer"
           >

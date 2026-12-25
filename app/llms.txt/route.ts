@@ -29,6 +29,7 @@ ${business.description} The business is owned by ${business.owner} and licensed 
 
 - Business type: electrician / electrical contractor (residential and commercial)
 - Service area: ${area}
+- Business address: ${business.address.display}
 - Phone: ${business.workPhone.display} (main line, answered by an automated assistant)
 - Email: ${business.email}
 - Hours: ${hours}
@@ -40,7 +41,7 @@ ${business.description} The business is owned by ${business.owner} and licensed 
 
 - [Home](${url}/): overview, services, and how to get in touch
 - [Services](${url}/services): all electrical services
-- [Service areas](${url}/service-areas): communities served in San Luis Obispo County
+- [Service areas](${url}/service-areas): communities served in Orange County
 - [About](${url}/about): the business, owner, license, and how it works
 - [Request service](${url}/request-service): online service request form
 - [Contact](${url}/contact): phone, text, email, and hours

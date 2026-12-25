@@ -6,7 +6,7 @@ import { publishedAreas } from "@/config/areas";
 import { metadata as meta, JsonLd, graph, breadcrumbNode, webPageNode } from "@/lib/seo";
 export const metadata = meta(
   "About Pacific Plains Electric",
-  "Pacific Plains Electric is a licensed electrical contractor owned by Nicholas Kane, serving homes and businesses across San Luis Obispo County. CSLB #1162180.",
+  "Pacific Plains Electric is a licensed electrical contractor owned by Nicholas Kane, serving homes and businesses across Orange County. CSLB #1162180.",
   "/about",
 );
 export default function Page() {
