@@ -16,8 +16,8 @@ import {
 } from "@/components/public";
 import { metadata as meta, JsonLd, graph, webPageNode } from "@/lib/seo";
 export const metadata = meta(
-  "Pacific Plains Electric | SLO & Santa Barbara County Electrician",
-  "Licensed electrician serving San Luis Obispo and Santa Barbara Counties. Troubleshooting, repairs, panel upgrades, EV chargers, and lighting for homes and businesses.",
+  "Pacific Plains Electric | Orange County Electrician",
+  "Licensed electrician serving Orange County. Troubleshooting, repairs, panel upgrades, EV chargers, and lighting for homes and businesses.",
   "/",
   { absolute: true },
 );
@@ -46,7 +46,7 @@ export default function Home() {
           </h1>
           <p className="lede">
             Electrical repairs, troubleshooting, panel upgrades, EV chargers,
-            and more throughout San Luis Obispo and Santa Barbara counties.
+            and more throughout Orange County.
           </p>
           <Actions />
           <p className="hero-meta">
@@ -71,12 +71,11 @@ export default function Home() {
       <section className="section container">
         <SectionHead
           eyebrow="Service areas"
-          title="Proudly serving the Central Coast"
+          title="Proudly serving Orange County"
           link={{ label: "All service areas", href: "/service-areas" }}
         />
         <p>
-          Electrical services throughout San Luis Obispo and Santa Barbara
-          counties. Contact us to confirm coverage for your address.
+          Electrical services throughout Orange County. Contact us to confirm coverage for your address.
         </p>
         <AreaLinks />
         <CoverageCheck />

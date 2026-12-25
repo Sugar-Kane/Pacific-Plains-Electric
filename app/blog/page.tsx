@@ -15,7 +15,7 @@ import { getContent } from "@/lib/content";
 export const dynamic = "force-dynamic";
 export const metadata = meta(
   "Electrical Planning Guides",
-  "Practical guides for San Luis Obispo County homeowners: breaker trips, panel upgrades, 100 vs 200 amp service, EV chargers, GFCI and AFCI, and outdoor lighting.",
+  "Practical guides for Orange County homeowners: breaker trips, panel upgrades, 100 vs 200 amp service, EV chargers, GFCI and AFCI, and outdoor lighting.",
   "/blog",
 );
 export default async function Page() {
@@ -49,7 +49,7 @@ export default async function Page() {
       <PageHero
         eyebrow="Guides"
         title="Electrical planning guides"
-        description="Short, practical answers to the questions we hear most from homeowners in San Luis Obispo County."
+        description="Short, practical answers to the questions we hear most from homeowners in Orange County."
       />
       <section className="section container">
         <div className="article-grid">

@@ -4,7 +4,7 @@
 
 ## What was built
 
-The site uses a cream (light) and warm charcoal (dark) palette with forest green and ochre accents, a single system sans-serif typeface, and Central Coast imagery inspired by the supplied references. All colors are defined as tokens at the top of `app/globals.css`; components use tokens only. It includes Home, all nine service pages, About, Projects, Blog and three planning articles, FAQ, Contact, Request Service, privacy and terms. The schedule route directs customers to requests while scheduling is off. Appointment links fail safely with contact options until live appointment management exists.
+The site uses a cream (light) and warm charcoal (dark) palette with forest green and ochre accents, a single system sans-serif typeface, and Orange County imagery (the homepage shows the Huntington Beach Pier). All colors are defined as tokens at the top of `app/globals.css`; components use tokens only. It includes Home, all nine service pages, About, Projects, Blog and three planning articles, FAQ, Contact, Request Service, privacy and terms. The schedule route directs customers to requests while scheduling is off. Appointment links fail safely with contact options until live appointment management exists.
 
 The reference images' sample prices and contact details were replaced by the attached brief's business information: Nicholas Kane, CSLB #1162180, (805) 626-7761, nick@pacificplainselectric.com, and a $180 diagnostic. The initial fee-credit setting is false. Insurance is not advertised. No reviews, years in business, completed work, addresses, or available appointments were fabricated.
 
@@ -128,7 +128,7 @@ There are no upload or card-handling endpoints. No general analytics transport i
 
 Public pages are server rendered, with titles, descriptions, canonical URLs, Electrician/Service/Article/Breadcrumb JSON-LD, visible service breadcrumbs, sitemap, and robots. Published CMS content joins the dynamic sitemap. Drafts and private admin/appointment/auth routes are excluded. Preview deployments send noindex headers. No fake ratings, storefront addresses, or opening days are emitted.
 
-The service-area content describes San Luis Obispo County without manufacturing location landing pages. Dedicated service-area pages, automated internal-link suggestions, Search Console/Google Business Profile verification, and Core Web Vitals field measurements are future work.
+The service-area content describes Orange County (the business is based at 402 South Earlham Street, Orange, CA 92869) without manufacturing location landing pages. Dedicated service-area pages, automated internal-link suggestions, Search Console/Google Business Profile verification, and Core Web Vitals field measurements are future work.
 
 ## Domain and deployment
 

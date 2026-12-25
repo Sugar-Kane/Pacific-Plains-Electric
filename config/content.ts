@@ -52,11 +52,11 @@ export const services: Service[] = [
     name: "Residential Electrical",
     summary: "Repairs, upgrades, and new work for homes.",
     description:
-      "Pacific Plains Electric provides residential electrical services for homeowners, landlords, and property managers throughout San Luis Obispo County.",
+      "Pacific Plains Electric provides residential electrical services for homeowners, landlords, and property managers throughout Orange County.",
     metaTitle:
-      "Residential Electrician in SLO County | Pacific Plains Electric",
+      "Residential Electrician in Orange County | Pacific Plains Electric",
     metaDescription:
-      "Residential electrical services across San Luis Obispo County: troubleshooting, repairs, panel upgrades, EV chargers, lighting, and remodel wiring. CSLB #1162180.",
+      "Residential electrical services across Orange County: troubleshooting, repairs, panel upgrades, EV chargers, lighting, and remodel wiring. CSLB #1162180.",
     icon: "House",
     requestAs: "electrical-repair",
     audience: "Residential",
@@ -102,11 +102,11 @@ export const services: Service[] = [
     slug: "troubleshooting",
     name: "Electrical Troubleshooting",
     summary: "A $180 visit to find what's causing the problem.",
-    description: `Pacific Plains Electric troubleshoots electrical problems in homes and businesses across San Luis Obispo County. A diagnostic visit is $${business.diagnosticPrice}.`,
+    description: `Pacific Plains Electric troubleshoots electrical problems in homes and businesses across Orange County. A diagnostic visit is $${business.diagnosticPrice}.`,
     metaTitle:
-      "Electrical Troubleshooting, SLO County | Pacific Plains Electric",
+      "Electrical Troubleshooting, Orange County | Pacific Plains Electric",
     metaDescription:
-      "Breaker tripping, dead outlets, or flickering lights? A $180 diagnostic visit traces the cause and explains repair options. Serving San Luis Obispo County.",
+      "Breaker tripping, dead outlets, or flickering lights? A $180 diagnostic visit traces the cause and explains repair options. Serving Orange County.",
     icon: "Search",
     requestAs: "troubleshooting",
     audience: "Residential and commercial",
@@ -156,10 +156,10 @@ export const services: Service[] = [
     name: "Electrical Repair",
     summary: "Outlets, switches, breakers, and circuits that stopped working.",
     description:
-      "Pacific Plains Electric repairs outlets, switches, fixtures, breakers, and circuits for homes and businesses in San Luis Obispo County.",
-    metaTitle: "Electrical Repair in SLO County | Pacific Plains Electric",
+      "Pacific Plains Electric repairs outlets, switches, fixtures, breakers, and circuits for homes and businesses in Orange County.",
+    metaTitle: "Electrical Repair in Orange County | Pacific Plains Electric",
     metaDescription:
-      "Electrical repair for outlets, switches, breakers, fixtures, and circuits in San Luis Obispo County homes and businesses. Licensed contractor, CSLB #1162180.",
+      "Electrical repair for outlets, switches, breakers, fixtures, and circuits in Orange County homes and businesses. Licensed contractor, CSLB #1162180.",
     icon: "Wrench",
     requestAs: "electrical-repair",
     audience: "Residential and commercial",
@@ -204,10 +204,10 @@ export const services: Service[] = [
     name: "Panel Upgrades",
     summary: "More capacity for a remodel, new appliances, or an EV.",
     description:
-      "Pacific Plains Electric evaluates, upgrades, and replaces electrical panels for homes and businesses in San Luis Obispo County.",
-    metaTitle: "Electrical Panel Upgrades | San Luis Obispo County",
+      "Pacific Plains Electric evaluates, upgrades, and replaces electrical panels for homes and businesses in Orange County.",
+    metaTitle: "Electrical Panel Upgrades | Orange County",
     metaDescription:
-      "Electrical panel upgrades and replacements in San Luis Obispo County. Load evaluations for EV chargers, heat pumps, and remodels from a licensed electrician.",
+      "Electrical panel upgrades and replacements in Orange County. Load evaluations for EV chargers, heat pumps, and remodels from a licensed electrician.",
     icon: "PanelsTopLeft",
     requestAs: "panel-upgrades",
     audience: "Residential and commercial",
@@ -215,7 +215,7 @@ export const services: Service[] = [
     overview: [
       "The panel distributes power from the utility to every circuit in the building. An upgrade usually means more capacity (for example, moving from 100 to 200 amps), more breaker spaces, or replacing an older panel that is worn or unreliable.",
       "An upgrade isn't automatic. A load evaluation compares what the home uses, and what you plan to add, against what the existing service can supply. Sometimes a new circuit or a load-management device is enough.",
-      "Service upgrades require a permit and inspection from your local building department and coordination with the utility, which is PG&E in most of San Luis Obispo County. We'll go over permit requirements with your quote.",
+      "Service upgrades require a permit and inspection from your local building department and coordination with the utility, which is Southern California Edison in most of Orange County (Anaheim Public Utilities in Anaheim). We'll go over permit requirements with your quote.",
     ],
     reasons: [
       "Adding an EV charger, heat pump, spa, or ADU",
@@ -244,7 +244,7 @@ export const services: Service[] = [
       },
       {
         q: "Do you upgrade electrical panels?",
-        a: "Yes. Pacific Plains Electric evaluates, upgrades, and replaces panels for homes and businesses in San Luis Obispo County.",
+        a: "Yes. Pacific Plains Electric evaluates, upgrades, and replaces panels for homes and businesses in Orange County.",
       },
     ],
     related: [
@@ -258,11 +258,11 @@ export const services: Service[] = [
     name: "EV Charger Installation",
     summary: "Home and workplace chargers, sized to your panel.",
     description:
-      "Pacific Plains Electric installs Level 2 EV chargers, including Tesla Wall Connectors, for homes and businesses in San Luis Obispo County.",
+      "Pacific Plains Electric installs Level 2 EV chargers, including Tesla Wall Connectors, for homes and businesses in Orange County.",
     metaTitle:
-      "EV Charger Installation in SLO County | Pacific Plains Electric",
+      "EV Charger Installation in Orange County | Pacific Plains Electric",
     metaDescription:
-      "Level 2 EV charger and Tesla Wall Connector installation in San Luis Obispo County, with circuits sized to your panel and vehicle. Licensed electrical contractor.",
+      "Level 2 EV charger and Tesla Wall Connector installation in Orange County, with circuits sized to your panel and vehicle. Licensed electrical contractor.",
     icon: "CarFront",
     requestAs: "ev-charger-installation",
     audience: "Residential and commercial",
@@ -305,10 +305,10 @@ export const services: Service[] = [
     name: "Lighting Installation",
     summary: "Interior fixtures, dimmers, and exterior and landscape lighting.",
     description:
-      "Pacific Plains Electric installs and repairs interior, exterior, and landscape lighting for homes and businesses in San Luis Obispo County.",
-    metaTitle: "Lighting Installation in SLO County | Pacific Plains Electric",
+      "Pacific Plains Electric installs and repairs interior, exterior, and landscape lighting for homes and businesses in Orange County.",
+    metaTitle: "Lighting Installation in Orange County | Pacific Plains Electric",
     metaDescription:
-      "Indoor, outdoor, and landscape lighting installation in San Luis Obispo County: fixtures, recessed lights, dimmers, and controls from a licensed electrician.",
+      "Indoor, outdoor, and landscape lighting installation in Orange County: fixtures, recessed lights, dimmers, and controls from a licensed electrician.",
     icon: "Lamp",
     requestAs: "lighting",
     audience: "Residential and commercial",
@@ -347,10 +347,10 @@ export const services: Service[] = [
     name: "Outlets and Switches",
     summary: "New outlets, GFCI and USB outlets, switches, and dimmers.",
     description:
-      "Pacific Plains Electric installs, replaces, and repairs outlets and switches, including GFCI, AFCI, and USB outlets, in San Luis Obispo County.",
+      "Pacific Plains Electric installs, replaces, and repairs outlets and switches, including GFCI, AFCI, and USB outlets, in Orange County.",
     metaTitle: "Outlet and Switch Installation | Pacific Plains Electric",
     metaDescription:
-      "Outlet and switch installation in San Luis Obispo County: new outlets, GFCI and AFCI protection, USB outlets, dimmers, and replacing two-prong outlets.",
+      "Outlet and switch installation in Orange County: new outlets, GFCI and AFCI protection, USB outlets, dimmers, and replacing two-prong outlets.",
     icon: "Plug",
     requestAs: "electrical-repair",
     audience: "Residential and commercial",
@@ -391,10 +391,10 @@ export const services: Service[] = [
     name: "Dedicated Circuits",
     summary: "Circuits for appliances, EVs, shops, and equipment.",
     description:
-      "Pacific Plains Electric installs dedicated circuits for appliances, EV chargers, workshops, and equipment in San Luis Obispo County homes and businesses.",
+      "Pacific Plains Electric installs dedicated circuits for appliances, EV chargers, workshops, and equipment in Orange County homes and businesses.",
     metaTitle: "Dedicated Circuit Installation | Pacific Plains Electric",
     metaDescription:
-      "Dedicated circuits in San Luis Obispo County for kitchen appliances, EV chargers, spas, heat pumps, workshops, and commercial equipment. Licensed electrician.",
+      "Dedicated circuits in Orange County for kitchen appliances, EV chargers, spas, heat pumps, workshops, and commercial equipment. Licensed electrician.",
     icon: "Cable",
     requestAs: "electrical-repair",
     audience: "Residential and commercial",
@@ -437,18 +437,18 @@ export const services: Service[] = [
     name: "Remodel Electrical",
     summary: "Wiring for kitchen, bath, and whole-home remodels.",
     description:
-      "Pacific Plains Electric plans and installs electrical work for kitchen, bathroom, and whole-home remodels in San Luis Obispo County.",
+      "Pacific Plains Electric plans and installs electrical work for kitchen, bathroom, and whole-home remodels in Orange County.",
     metaTitle:
-      "Remodel Electrical Work in SLO County | Pacific Plains Electric",
+      "Remodel Electrical Work in Orange County | Pacific Plains Electric",
     metaDescription:
-      "Electrical work for kitchen, bath, and whole-home remodels in San Luis Obispo County, from new circuits and lighting to panel capacity and code updates.",
+      "Electrical work for kitchen, bath, and whole-home remodels in Orange County, from new circuits and lighting to panel capacity and code updates.",
     icon: "House",
     requestAs: "new-construction",
     audience: "Residential",
     listed: true,
     overview: [
       "A remodel is the best time to update electrical work, because the walls are open. Kitchens typically need several dedicated appliance circuits and GFCI-protected countertop outlets; bathrooms need GFCI protection and their own circuits; and new lighting has to meet California's Title 24 requirements.",
-      "In older Central Coast homes, a remodel can also reveal original wiring, ungrounded circuits, or a panel without room for what's being added. Planning the electrical early avoids surprises later in the project.",
+      "In older Orange County homes, a remodel can also reveal original wiring, ungrounded circuits, or a panel without room for what's being added. Planning the electrical early avoids surprises later in the project.",
     ],
     reasons: [
       "Kitchen and bathroom remodels",
@@ -465,7 +465,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: "Do remodels need an electrical permit?",
-        a: "Most remodels that add or change circuits do. Permits come from your city's building department, or from the County of San Luis Obispo in unincorporated areas. We'll go over permit requirements with your quote.",
+        a: "Most remodels that add or change circuits do. Permits come from your city's building department, or from the County of Orange in unincorporated areas. We'll go over permit requirements with your quote.",
       },
     ],
     related: ["new-construction", "panel-upgrades", "lighting"],
@@ -475,10 +475,10 @@ export const services: Service[] = [
     name: "New Construction",
     summary: "Wiring for new homes, additions, and ADUs.",
     description:
-      "Pacific Plains Electric provides electrical planning and installation for new homes, additions, and ADUs in San Luis Obispo County.",
+      "Pacific Plains Electric provides electrical planning and installation for new homes, additions, and ADUs in Orange County.",
     metaTitle: "New Construction Electrical | Pacific Plains Electric",
     metaDescription:
-      "Electrical planning and installation for new homes, additions, and ADUs in San Luis Obispo County, coordinated with your builder and project team.",
+      "Electrical planning and installation for new homes, additions, and ADUs in Orange County, coordinated with your builder and project team.",
     icon: "House",
     requestAs: "new-construction",
     audience: "Residential and commercial",
@@ -511,10 +511,10 @@ export const services: Service[] = [
     name: "Commercial Electrical",
     summary: "Tenant improvements, repairs, and upgrades for businesses.",
     description:
-      "Pacific Plains Electric provides commercial electrical services for businesses, tenant spaces, and property managers in San Luis Obispo County.",
-    metaTitle: "Commercial Electrician in SLO County | Pacific Plains Electric",
+      "Pacific Plains Electric provides commercial electrical services for businesses, tenant spaces, and property managers in Orange County.",
+    metaTitle: "Commercial Electrician in Orange County | Pacific Plains Electric",
     metaDescription:
-      "Commercial electrical services in San Luis Obispo County: tenant improvements, troubleshooting, lighting upgrades, and equipment circuits for businesses.",
+      "Commercial electrical services in Orange County: tenant improvements, troubleshooting, lighting upgrades, and equipment circuits for businesses.",
     icon: "Building2",
     requestAs: "commercial-electrical",
     audience: "Commercial",
@@ -538,7 +538,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: "Do you perform commercial electrical work?",
-        a: "Yes. Pacific Plains Electric works with businesses and property managers in San Luis Obispo County.",
+        a: "Yes. Pacific Plains Electric works with businesses and property managers in Orange County.",
       },
     ],
     related: ["lighting", "dedicated-circuits", "service-plans"],
@@ -548,10 +548,10 @@ export const services: Service[] = [
     name: "Generators",
     summary: "Backup power planning and installation.",
     description:
-      "Pacific Plains Electric plans and installs backup generator connections for homes and businesses in San Luis Obispo County.",
-    metaTitle: "Generator Installation, SLO County | Pacific Plains Electric",
+      "Pacific Plains Electric plans and installs backup generator connections for homes and businesses in Orange County.",
+    metaTitle: "Generator Installation, Orange County | Pacific Plains Electric",
     metaDescription:
-      "Backup generator planning and installation in San Luis Obispo County, including transfer switches and interlocks so the generator connects safely to your panel.",
+      "Backup generator planning and installation in Orange County, including transfer switches and interlocks so the generator connects safely to your panel.",
     icon: "Zap",
     requestAs: "generators",
     audience: "Residential and commercial",
@@ -579,10 +579,10 @@ export const services: Service[] = [
     name: "Service and Maintenance",
     summary: "Ongoing care for homes and managed properties.",
     description:
-      "Pacific Plains Electric provides recurring electrical service and maintenance for homes, businesses, and managed properties in San Luis Obispo County.",
+      "Pacific Plains Electric provides recurring electrical service and maintenance for homes, businesses, and managed properties in Orange County.",
     metaTitle: "Electrical Maintenance | Pacific Plains Electric",
     metaDescription:
-      "Recurring electrical service for homes, rentals, and managed properties in San Luis Obispo County. Scope and pricing confirmed individually with Nicholas Kane.",
+      "Recurring electrical service for homes, rentals, and managed properties in Orange County. Scope and pricing confirmed individually with Nicholas Kane.",
     icon: "ClipboardCheck",
     requestAs: "service-plans",
     audience: "Residential and commercial",
@@ -632,7 +632,7 @@ export const process = [
 export const faqs: Faq[] = [
   {
     q: "What areas does Pacific Plains Electric serve?",
-    a: "Pacific Plains Electric serves homes and businesses throughout San Luis Obispo County, California, including San Luis Obispo, Arroyo Grande, Grover Beach, Pismo Beach, Nipomo, Avila Beach, Morro Bay, Atascadero, and Paso Robles, as well as all of Santa Barbara County. Contact us to confirm service for your address.",
+    a: "Pacific Plains Electric serves homes and businesses throughout Orange County, California, including Orange, Villa Park, Anaheim, Santa Ana, Tustin, Irvine, Fullerton, Yorba Linda, Huntington Beach, and Newport Beach. We're based in Orange. Contact us to confirm service for your address.",
   },
   {
     q: "How much does an electrician service call cost?",
@@ -764,7 +764,7 @@ export const articles: Article[] = [
       ],
       [
         "If you do upgrade",
-        "A service upgrade requires a permit, an inspection, and coordination with the utility (PG&E in most of San Luis Obispo County) to disconnect and reconnect power.",
+        "A service upgrade requires a permit, an inspection, and coordination with the utility (Southern California Edison in most of Orange County, or Anaheim Public Utilities in Anaheim) to disconnect and reconnect power.",
       ],
     ],
     related: ["panel-upgrades", "ev-charger-installation"],
@@ -841,7 +841,7 @@ export const articles: Article[] = [
     category: "EV charging",
     dek: "A few details to gather before you request an installation.",
     metaDescription:
-      "Planning a home EV charger in San Luis Obispo County: choosing a location, checking panel capacity, and what to share with your electrician before a quote.",
+      "Planning a home EV charger in Orange County: choosing a location, checking panel capacity, and what to share with your electrician before a quote.",
     published: "2026-10-03",
     icon: "CarFront",
     sections: [
@@ -895,7 +895,7 @@ export const articles: Article[] = [
     category: "Lighting",
     dek: "Make entrances, paths, and outdoor spaces work better after sunset.",
     metaDescription:
-      "Planning outdoor lighting for a Central Coast home: entries, paths, and patios, choosing controls, and fixtures that hold up to salt air and coastal fog.",
+      "Planning outdoor lighting for an Orange County home: entries, paths, and patios, choosing controls, and fixtures that hold up to salt air and coastal fog.",
     published: "2026-10-03",
     icon: "Lamp",
     sections: [

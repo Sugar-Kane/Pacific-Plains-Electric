@@ -4,7 +4,7 @@
  * same FAQs. tests/i18n-parity.test.ts fails if a list here and its English
  * counterpart drift apart.
  *
- * Prices, license numbers, the utility (PG&E, Southern California Edison) and
+ * Prices, license numbers, the utility (Southern California Edison, Anaheim Public Utilities) and
  * code names (Title 24, GFCI, AFCI) stay exactly as in English.
  */
 import { business } from "./business";
@@ -24,7 +24,7 @@ const price = `$${business.diagnosticPrice}`;
 
 export const servicesEs: Record<string, ServiceEs> = {
   "residential-electrical": {
-    description: "Pacific Plains Electric ofrece servicios eléctricos residenciales para propietarios, arrendadores y administradores de propiedades en los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric ofrece servicios eléctricos residenciales para propietarios, arrendadores y administradores de propiedades en el condado de Orange.",
     metaDescription: "Servicios eléctricos residenciales: diagnóstico, reparaciones, mejoras de panel, cargadores para vehículos eléctricos, iluminación y cableado para remodelaciones. CSLB #1162180.",
     overview: [
       "La mayoría del trabajo eléctrico en el hogar se divide en tres grupos: encontrar y reparar problemas, aumentar la capacidad e instalar algo nuevo. Pacific Plains Electric atiende los tres en casas unifamiliares, propiedades de alquiler y unidades de vivienda accesorias (ADU).",
@@ -52,7 +52,7 @@ export const servicesEs: Record<string, ServiceEs> = {
     ],
   },
   troubleshooting: {
-    description: `Pacific Plains Electric diagnostica problemas eléctricos en hogares y negocios de los condados de San Luis Obispo y Santa Barbara. La visita de diagnóstico cuesta ${price}.`,
+    description: `Pacific Plains Electric diagnostica problemas eléctricos en hogares y negocios del condado de Orange. La visita de diagnóstico cuesta ${price}.`,
     metaDescription: `¿Se dispara un interruptor, no funciona un tomacorriente o parpadean las luces? Una visita de diagnóstico de ${price} encuentra la causa y explica las opciones de reparación.`,
     overview: [
       "Los problemas eléctricos muchas veces no están donde aparecen. Un tomacorriente sin corriente puede deberse a un GFCI disparado dos habitaciones más allá, y un interruptor que se dispara de noche puede ser un electrodoméstico defectuoso y no el circuito. Diagnosticar significa rastrear el síntoma hasta la causa antes de reemplazar algo.",
@@ -84,7 +84,7 @@ export const servicesEs: Record<string, ServiceEs> = {
     ],
   },
   "electrical-repair": {
-    description: "Pacific Plains Electric repara tomacorrientes, interruptores, lámparas, interruptores automáticos y circuitos en hogares y negocios de los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric repara tomacorrientes, interruptores, lámparas, interruptores automáticos y circuitos en hogares y negocios del condado de Orange.",
     metaDescription: "Reparación de tomacorrientes, interruptores, interruptores automáticos, lámparas y circuitos en hogares y negocios. Contratista con licencia, CSLB #1162180.",
     overview: [
       "La mayoría de las reparaciones eléctricas se deben a un dispositivo desgastado, una conexión floja o sobrecalentada, o una sección de cableado dañada. Una vez que se encuentra la causa, la reparación suele ser sencilla; por eso empezamos con pruebas, no con suposiciones.",
@@ -114,12 +114,12 @@ export const servicesEs: Record<string, ServiceEs> = {
     ],
   },
   "panel-upgrades": {
-    description: "Pacific Plains Electric evalúa, mejora y reemplaza paneles eléctricos en hogares y negocios de los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric evalúa, mejora y reemplaza paneles eléctricos en hogares y negocios del condado de Orange.",
     metaDescription: "Mejora y reemplazo de paneles eléctricos. Evaluaciones de carga para cargadores de vehículos eléctricos, bombas de calor y remodelaciones, por un electricista con licencia.",
     overview: [
       "El panel distribuye la electricidad de la compañía eléctrica a cada circuito del edificio. Una mejora suele significar más capacidad (por ejemplo, pasar de 100 a 200 amperios), más espacios para interruptores o reemplazar un panel antiguo que está desgastado o no es confiable.",
       "Una mejora no siempre es necesaria. Una evaluación de carga compara lo que consume la casa, y lo que usted piensa agregar, con lo que el servicio actual puede suministrar. A veces basta con un circuito nuevo o un dispositivo de control de carga.",
-      "Las mejoras del servicio requieren un permiso e inspección del departamento de construcción local y coordinación con la compañía eléctrica, que es PG&E en la mayor parte del condado de San Luis Obispo. Le explicaremos los requisitos del permiso junto con el presupuesto.",
+      "Las mejoras del servicio requieren un permiso e inspección del departamento de construcción local y coordinación con la compañía eléctrica, que es Southern California Edison en la mayor parte del condado de Orange (Anaheim Public Utilities en Anaheim). Le explicaremos los requisitos del permiso junto con el presupuesto.",
     ],
     reasons: [
       "Agregar un cargador para vehículo eléctrico, bomba de calor, spa o ADU",
@@ -143,11 +143,11 @@ export const servicesEs: Record<string, ServiceEs> = {
     ],
     faqs: [
       { q: "¿Cómo sé si necesito mejorar mi panel?", a: "Las señales comunes son interruptores que se disparan con frecuencia, no tener espacios libres para interruptores, una caja de fusibles o un panel antiguo, y planes de agregar un cargador para vehículo eléctrico, una bomba de calor o una ampliación. Una evaluación de carga lo confirma." },
-      { q: "¿Mejoran paneles eléctricos?", a: "Sí. Pacific Plains Electric evalúa, mejora y reemplaza paneles en hogares y negocios de los condados de San Luis Obispo y Santa Barbara." },
+      { q: "¿Mejoran paneles eléctricos?", a: "Sí. Pacific Plains Electric evalúa, mejora y reemplaza paneles en hogares y negocios del condado de Orange." },
     ],
   },
   "ev-charger-installation": {
-    description: "Pacific Plains Electric instala cargadores de nivel 2 para vehículos eléctricos, incluidos los Tesla Wall Connector, en hogares y negocios de los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric instala cargadores de nivel 2 para vehículos eléctricos, incluidos los Tesla Wall Connector, en hogares y negocios del condado de Orange.",
     metaDescription: "Instalación de cargadores de nivel 2 para vehículos eléctricos y Tesla Wall Connector, con circuitos adecuados a su panel y su vehículo. Contratista eléctrico con licencia.",
     overview: [
       "Un cargador de nivel 2 funciona con un circuito dedicado de 240 voltios y es la instalación más común en el hogar. Como la carga de un vehículo eléctrico es una carga continua, el circuito se dimensiona al 125 % de la salida del cargador. Un cargador de 48 amperios necesita un circuito de 60 amperios; uno de 32 amperios necesita un circuito de 40 amperios.",
@@ -173,7 +173,7 @@ export const servicesEs: Record<string, ServiceEs> = {
     ],
   },
   lighting: {
-    description: "Pacific Plains Electric instala y repara iluminación interior, exterior y de jardín en hogares y negocios de los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric instala y repara iluminación interior, exterior y de jardín en hogares y negocios del condado de Orange.",
     metaDescription: "Instalación de iluminación interior, exterior y de jardín: lámparas, luces empotradas, reguladores de intensidad y controles, por un electricista con licencia.",
     overview: [
       "El trabajo de iluminación va desde cambiar una lámpara hasta agregar luces empotradas, luces debajo de los gabinetes, luces de seguridad exteriores e iluminación de caminos o jardín con temporizadores o sensores de movimiento.",
@@ -197,7 +197,7 @@ export const servicesEs: Record<string, ServiceEs> = {
     ],
   },
   "outlet-switch-installation": {
-    description: "Pacific Plains Electric instala, reemplaza y repara tomacorrientes e interruptores, incluidos los tomacorrientes GFCI, AFCI y USB, en los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric instala, reemplaza y repara tomacorrientes e interruptores, incluidos los tomacorrientes GFCI, AFCI y USB, en el condado de Orange.",
     metaDescription: "Instalación de tomacorrientes e interruptores: tomacorrientes nuevos, protección GFCI y AFCI, tomacorrientes USB, reguladores de intensidad y reemplazo de tomacorrientes de dos clavijas.",
     overview: [
       "Los tomacorrientes y los interruptores se desgastan, y muchas casas no tienen suficientes donde se necesitan. Los trabajos comunes incluyen agregar tomacorrientes, reemplazar dispositivos desgastados o dañados, agregar protección GFCI en cocinas, baños, garajes y exteriores, y actualizar tomacorrientes de dos clavijas sin conexión a tierra.",
@@ -227,7 +227,7 @@ export const servicesEs: Record<string, ServiceEs> = {
     ],
   },
   "dedicated-circuits": {
-    description: "Pacific Plains Electric instala circuitos dedicados para electrodomésticos, cargadores de vehículos eléctricos, talleres y equipos en hogares y negocios de los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric instala circuitos dedicados para electrodomésticos, cargadores de vehículos eléctricos, talleres y equipos en hogares y negocios del condado de Orange.",
     metaDescription: "Circuitos dedicados para electrodomésticos de cocina, cargadores de vehículos eléctricos, spas, bombas de calor, talleres y equipos comerciales. Electricista con licencia.",
     overview: [
       "Un circuito dedicado alimenta un solo electrodoméstico o equipo, así que no comparte capacidad con nada más. Las cargas grandes o con motor necesitan uno, y el código exige muchos: estufas, secadoras, lavavajillas, microondas, cargadores de vehículos eléctricos, spas y bombas de calor, entre otros.",
@@ -255,11 +255,11 @@ export const servicesEs: Record<string, ServiceEs> = {
     ],
   },
   "remodel-electrical": {
-    description: "Pacific Plains Electric planifica e instala el trabajo eléctrico para remodelaciones de cocinas, baños y casas completas en los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric planifica e instala el trabajo eléctrico para remodelaciones de cocinas, baños y casas completas en el condado de Orange.",
     metaDescription: "Trabajo eléctrico para remodelaciones de cocinas, baños y casas completas, desde circuitos nuevos e iluminación hasta capacidad del panel y actualizaciones al código.",
     overview: [
       "Una remodelación es el mejor momento para actualizar el sistema eléctrico, porque las paredes están abiertas. Las cocinas suelen necesitar varios circuitos dedicados para electrodomésticos y tomacorrientes de encimera con protección GFCI; los baños necesitan protección GFCI y sus propios circuitos; y la iluminación nueva debe cumplir los requisitos del Title 24 de California.",
-      "En las casas antiguas de la Costa Central, una remodelación también puede revelar cableado original, circuitos sin conexión a tierra o un panel sin espacio para lo que se agrega. Planificar la parte eléctrica desde el principio evita sorpresas más adelante.",
+      "En las casas antiguas del condado de Orange, una remodelación también puede revelar cableado original, circuitos sin conexión a tierra o un panel sin espacio para lo que se agrega. Planificar la parte eléctrica desde el principio evita sorpresas más adelante.",
     ],
     reasons: [
       "Remodelaciones de cocinas y baños",
@@ -274,11 +274,11 @@ export const servicesEs: Record<string, ServiceEs> = {
       "Coordinación con el resto del equipo del proyecto",
     ],
     faqs: [
-      { q: "¿Las remodelaciones necesitan un permiso eléctrico?", a: "La mayoría de las remodelaciones que agregan o modifican circuitos lo necesitan. Los permisos los emite el departamento de construcción de su ciudad o, en las zonas no incorporadas, el condado de San Luis Obispo. Le explicaremos los requisitos del permiso junto con el presupuesto." },
+      { q: "¿Las remodelaciones necesitan un permiso eléctrico?", a: "La mayoría de las remodelaciones que agregan o modifican circuitos lo necesitan. Los permisos los emite el departamento de construcción de su ciudad o, en las zonas no incorporadas, el condado de Orange. Le explicaremos los requisitos del permiso junto con el presupuesto." },
     ],
   },
   "new-construction": {
-    description: "Pacific Plains Electric ofrece planificación e instalación eléctrica para casas nuevas, ampliaciones y ADU en los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric ofrece planificación e instalación eléctrica para casas nuevas, ampliaciones y ADU en el condado de Orange.",
     metaDescription: "Planificación e instalación eléctrica para casas nuevas, ampliaciones y ADU, coordinadas con su constructor y el equipo del proyecto.",
     overview: [
       "La parte eléctrica de una construcción nueva incluye el servicio, el panel, el cableado preliminar y el acabado de una casa nueva, una ampliación o una unidad de vivienda accesoria, además de las inspecciones intermedias.",
@@ -299,7 +299,7 @@ export const servicesEs: Record<string, ServiceEs> = {
     faqs: [],
   },
   "commercial-electrical": {
-    description: "Pacific Plains Electric ofrece servicios eléctricos comerciales para negocios, locales comerciales y administradores de propiedades en los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric ofrece servicios eléctricos comerciales para negocios, locales comerciales y administradores de propiedades en el condado de Orange.",
     metaDescription: "Servicios eléctricos comerciales: adecuaciones de locales, diagnóstico, mejoras de iluminación y circuitos para equipos de negocios.",
     overview: [
       "Los negocios necesitan un trabajo eléctrico confiable y programado según su horario de operación. El trabajo comercial incluye adecuaciones para locales nuevos o que cambian, diagnóstico y reparaciones, mejoras de iluminación y circuitos para equipos.",
@@ -318,11 +318,11 @@ export const servicesEs: Record<string, ServiceEs> = {
       "Circuitos dedicados para equipos",
     ],
     faqs: [
-      { q: "¿Realizan trabajo eléctrico comercial?", a: "Sí. Pacific Plains Electric trabaja con negocios y administradores de propiedades en los condados de San Luis Obispo y Santa Barbara." },
+      { q: "¿Realizan trabajo eléctrico comercial?", a: "Sí. Pacific Plains Electric trabaja con negocios y administradores de propiedades en el condado de Orange." },
     ],
   },
   generators: {
-    description: "Pacific Plains Electric planifica e instala conexiones de generadores de respaldo para hogares y negocios en los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric planifica e instala conexiones de generadores de respaldo para hogares y negocios en el condado de Orange.",
     metaDescription: "Planificación e instalación de generadores de respaldo, incluidos interruptores de transferencia y enclavamientos para conectar el generador al panel de forma segura.",
     overview: [
       "Un generador debe conectarse al panel mediante un interruptor de transferencia o un enclavamiento aprobado. Así no envía electricidad de regreso a la línea de la compañía eléctrica, lo que puede lesionar a los trabajadores de la línea, ni choca con la red cuando vuelve la electricidad. Conectar un generador a un tomacorriente de la casa nunca es seguro.",
@@ -342,7 +342,7 @@ export const servicesEs: Record<string, ServiceEs> = {
     faqs: [],
   },
   "service-plans": {
-    description: "Pacific Plains Electric ofrece servicio y mantenimiento eléctrico periódico para hogares, negocios y propiedades administradas en los condados de San Luis Obispo y Santa Barbara.",
+    description: "Pacific Plains Electric ofrece servicio y mantenimiento eléctrico periódico para hogares, negocios y propiedades administradas en el condado de Orange.",
     metaDescription: "Servicio eléctrico periódico para hogares, propiedades de alquiler y propiedades administradas. El alcance y el precio se confirman individualmente con Nicholas Kane.",
     overview: [
       "Los propietarios y administradores con varias unidades, o los negocios que no pueden permitirse interrupciones, suelen preferir un acuerdo periódico en lugar de llamadas aisladas. El alcance y el precio se confirman individualmente.",
@@ -370,7 +370,7 @@ export const processEs = [
 
 /** The same answered questions, in the same order, as `answeredFaqs` in config/content.ts. */
 export const faqsEs: { q: string; a: string }[] = [
-  { q: "¿En qué zonas ofrece servicio Pacific Plains Electric?", a: "Pacific Plains Electric atiende hogares y negocios en todo el condado de San Luis Obispo, California, incluidos San Luis Obispo, Arroyo Grande, Grover Beach, Pismo Beach, Nipomo, Avila Beach, Morro Bay, Atascadero y Paso Robles, además de todo el condado de Santa Barbara. Contáctenos para confirmar el servicio en su dirección." },
+  { q: "¿En qué zonas ofrece servicio Pacific Plains Electric?", a: "Pacific Plains Electric atiende hogares y negocios en todo el condado de Orange, California, incluidos Orange, Villa Park, Anaheim, Santa Ana, Tustin, Irvine, Fullerton, Yorba Linda, Huntington Beach y Newport Beach. Tenemos nuestra sede en Orange. Contáctenos para confirmar el servicio en su dirección." },
   { q: "¿Cuánto cuesta una visita de un electricista?", a: `La visita de diagnóstico cuesta ${price}. Incluye la revisión en el lugar y una explicación de lo que encontremos. ${diagnosticEs}` },
   { q: "¿Pacific Plains Electric es un electricista con licencia?", a: `Sí. Pacific Plains Electric es un contratista con licencia en California, ${business.license}, propiedad de ${business.owner}.` },
   { q: "¿Pacific Plains Electric instala cargadores para vehículos eléctricos?", a: "Sí, incluidos cargadores de nivel 2 para el hogar como el Tesla Wall Connector, en hogares y negocios. El circuito se dimensiona según el cargador y la capacidad disponible de su panel." },
@@ -385,84 +385,85 @@ export type AreaEs = { intro: string; considerations: { title: string; body: str
 
 /** Same areas and the same considerations, in the same order, as config/areas.ts. */
 export const areasEs: Record<string, AreaEs> = {
-  "san-luis-obispo": {
-    intro: "Pacific Plains Electric ofrece servicios eléctricos residenciales y comerciales en la ciudad de San Luis Obispo, desde diagnóstico y reparaciones en casas antiguas hasta mejoras de panel y cargadores para vehículos eléctricos en casas más nuevas.",
+  orange: {
+    intro: "Pacific Plains Electric tiene su sede en la ciudad de Orange y ofrece aquí servicios eléctricos residenciales y comerciales, desde reparaciones en las casas antiguas de Old Towne hasta mejoras de panel, cargadores para vehículos eléctricos y cableado para remodelaciones en toda la ciudad.",
     considerations: [
-      { title: "Casas antiguas cerca del centro", body: "Muchas casas de los barrios antiguos alrededor del centro se cablearon para mucho menos de lo que consume un hogar moderno. Los tomacorrientes de dos clavijas, los paneles pequeños y los circuitos que se disparan cuando funcionan juntos el microondas y la tostadora son motivos comunes para una visita de diagnóstico." },
-      { title: "Propiedades de alquiler y administradores", body: "Con un gran mercado de alquiler alrededor de Cal Poly, gran parte del trabajo eléctrico aquí son reparaciones entre inquilinos, reemplazo de luces y tomacorrientes, y confirmar que los circuitos de las alarmas de humo y de la cocina funcionan antes de la mudanza." },
-      { title: "ADU, vehículos eléctricos y capacidad del panel", body: "Agregar una unidad de vivienda accesoria, una bomba de calor o un cargador para vehículo eléctrico usa el mismo panel. Una evaluación de carga indica si el servicio actual puede soportarlo o si primero necesita una mejora." },
+      { title: "Old Towne y casas antiguas", body: "Muchas casas en Old Towne Orange y sus alrededores tienen décadas, y son comunes el cableado original, los paneles pequeños y los tomacorrientes de dos patas. Las casas del distrito histórico pueden necesitar revisión para cambios exteriores visibles, así que conviene planificar desde el principio dónde irán las lámparas y los equipos." },
+      { title: "Urbanizaciones de mediados de siglo con nuevas cargas", body: "Las casas de los años 50 y 60 se cablearon para mucho menos de lo que consume un hogar moderno. Agregar un cargador para vehículo eléctrico, una bomba de calor o una ADU suele empezar con una evaluación de carga para ver si el servicio existente lo soporta." },
+      { title: "Terrenos grandes en las colinas", body: "Las propiedades hacia las colinas del este suelen tener garajes separados, talleres, piscinas y circuitos largos de iluminación exterior. La electricidad para una construcción anexa se planifica según la distancia, la carga y la capacidad disponible del panel principal." },
     ],
   },
-  nipomo: {
-    intro: "Pacific Plains Electric atiende a propietarios y negocios en Nipomo, incluidas las urbanizaciones más nuevas y las propiedades rurales más grandes de Nipomo Mesa.",
+  "villa-park": {
+    intro: "Pacific Plains Electric atiende a propietarios en Villa Park, una pequeña ciudad residencial de terrenos grandes y casas a la medida rodeada por la ciudad de Orange.",
     considerations: [
-      { title: "Terrenos grandes y construcciones anexas", body: "Los garajes independientes, talleres, graneros y cobertizos suelen necesitar su propio alimentador o subpanel. Llevar electricidad a una construcción anexa se planifica según la distancia, la carga y la capacidad disponible del panel principal." },
-      { title: "Pozos, bombas y portones", body: "Las parcelas rurales suelen depender de bombas de pozo, motores de portones e iluminación exterior en circuitos largos. Cuando una bomba o un portón deja de funcionar, la causa suele ser un interruptor automático que falló, una mala conexión o una caída de voltaje en el recorrido." },
-      { title: "Casas nuevas que agregan carga para vehículos eléctricos", body: "Muchas casas nuevas de Nipomo tienen espacio en el panel para un cargador de nivel 2, pero conviene confirmarlo con una evaluación de carga antes de elegir el tamaño del cargador." },
+      { title: "Casas grandes, cargas grandes", body: "Las casas a la medida con piscina, spa, cocina exterior y varios sistemas de climatización exigen mucho del panel. Una evaluación de carga muestra si hay espacio para un cargador de vehículo eléctrico u otra ampliación antes de elegir equipos." },
+      { title: "Iluminación de jardín y exterior", body: "Las entradas largas, los jardines y los patios suelen depender de iluminación de jardín de bajo voltaje y circuitos exteriores. Cuando las luces fallan por secciones, la causa suele ser un transformador, una conexión enterrada o un GFCI disparado." },
+      { title: "Energía de respaldo", body: "Southern California Edison puede cortar la electricidad en áreas de alto riesgo de incendio durante condiciones climáticas peligrosas. Un generador conectado con un interruptor de transferencia o un enclavamiento aprobado mantiene lo esencial funcionando sin retroalimentar la línea de la compañía eléctrica." },
     ],
   },
-  "arroyo-grande": {
-    intro: "Pacific Plains Electric ofrece reparaciones, mejoras e instalaciones eléctricas para hogares y negocios en Arroyo Grande, desde el histórico Village hasta los barrios más nuevos.",
+  anaheim: {
+    intro: "Pacific Plains Electric ofrece reparaciones, mejoras e instalaciones eléctricas para hogares y negocios en Anaheim, desde los barrios antiguos cerca del centro hasta Anaheim Hills.",
     considerations: [
-      { title: "Casas antiguas y el Village", body: "Las casas y los locales antiguos pueden tener paneles anticuados, tomacorrientes sin conexión a tierra o cableado al que se le han hecho agregados con los años. Las remodelaciones son un buen momento para actualizar los circuitos al código vigente." },
-      { title: "Remodelaciones de cocinas y baños", body: "Las cocinas modernas necesitan varios circuitos dedicados para electrodomésticos y protección GFCI cerca del agua. Planificar la parte eléctrica desde el principio mantiene la remodelación a tiempo." },
-      { title: "Agregar cargas a un panel existente", body: "Los cargadores para vehículos eléctricos, los spas y las bombas de calor son los motivos más comunes por los que un panel se queda sin espacio. Una evaluación de carga muestra si necesita una mejora o solo un circuito nuevo." },
+      { title: "Una compañía eléctrica municipal", body: "En Anaheim la electricidad la suministra Anaheim Public Utilities, no Southern California Edison. Las mejoras del servicio y el trabajo en el medidor se coordinan con la compañía municipal, así que incluimos ese paso en el calendario." },
+      { title: "Casas de urbanizaciones antiguas", body: "Muchas casas de Anaheim son de los años 50 a 70. Son comunes los paneles pequeños, los interruptores saturados y los tomacorrientes sin conexión a tierra, y una remodelación es un buen momento para actualizar los circuitos al código vigente." },
+      { title: "Comercios y hostelería", body: "Las tiendas, los restaurantes y las oficinas necesitan iluminación confiable y circuitos dedicados para sus equipos, con el trabajo programado según su horario." },
     ],
   },
-  "grover-beach": {
-    intro: "Pacific Plains Electric atiende hogares y negocios en Grover Beach, donde muchas casas pequeñas y antiguas se están actualizando para la forma en que se vive hoy.",
+  "santa-ana": {
+    intro: "Pacific Plains Electric atiende hogares, propiedades de alquiler y negocios en Santa Ana, la sede del condado, incluidos sus barrios históricos y sus corredores comerciales.",
     considerations: [
-      { title: "Paneles pequeños en casas antiguas", body: "Las casas antiguas suelen tener servicios eléctricos más pequeños y menos circuitos de los que necesita un hogar moderno. Los disparos frecuentes de los interruptores y las luces que bajan de intensidad indican que el panel o un circuito están sobrecargados." },
-      { title: "Aire salino cerca de la playa", body: "El aire de la costa corroe las lámparas exteriores, los tomacorrientes exteriores, las bases de los medidores y las conexiones del panel más rápido que tierra adentro. Aquí duran más las lámparas resistentes a la corrosión y las cubiertas a prueba de intemperie." },
-      { title: "Tomacorrientes de dos clavijas", body: "Los tomacorrientes sin conexión a tierra son comunes en las viviendas antiguas. Se pueden actualizar con una conexión a tierra adecuada o con protección GFCI, según lo que permita el cableado." },
+      { title: "Barrios históricos", body: "Las casas antiguas de barrios como Floral Park y French Park todavía pueden tener cableado original, paneles pequeños o circuitos que se han ido agregando con los años. Las reparaciones y mejoras se planifican según la casa tal como es." },
+      { title: "Alquileres y edificios de varias unidades", body: "Los dúplex y apartamentos suelen necesitar reparaciones entre inquilinos, reemplazo de tomacorrientes y luces, y revisión de circuitos o medidores separados antes de la mudanza." },
+      { title: "Locales comerciales", body: "Los pequeños negocios que se instalan en un local existente suelen necesitar iluminación, tomacorrientes y circuitos para sus equipos adaptados a cómo lo van a usar." },
     ],
   },
-  "pismo-beach": {
-    intro: "Pacific Plains Electric ofrece servicios eléctricos para hogares, alquileres vacacionales y negocios en Pismo Beach.",
+  tustin: {
+    intro: "Pacific Plains Electric ofrece servicios eléctricos residenciales y comerciales en Tustin, desde casas antiguas en Old Town hasta los barrios más nuevos de Tustin Legacy.",
     considerations: [
-      { title: "Corrosión costera", body: "El aire salino es duro con la iluminación exterior, los tomacorrientes exteriores y los paneles instalados afuera. Reemplazar a tiempo las lámparas y conexiones corroídas evita problemas intermitentes que después son más difíciles de rastrear." },
-      { title: "Alquileres vacacionales", body: "Los propietarios y administradores de alquileres suelen necesitar reparaciones rápidas, iluminación exterior y de caminos confiable, y tomacorrientes que funcionen para cada huésped. Las visitas programadas entre reservas mantienen el trabajo fuera del camino." },
-      { title: "Espacios exteriores", body: "Las terrazas y los patios suelen agregar iluminación, tomacorrientes exteriores y circuitos para spa, y cada uno necesita la protección adecuada para lugares húmedos." },
+      { title: "Old Town y casas antiguas", body: "Las casas antiguas pueden tener paneles anticuados, tomacorrientes sin conexión a tierra o cableado que se ha ido agregando con los años. Las remodelaciones de cocina y baño son un buen momento para actualizar los circuitos al código vigente." },
+      { title: "Casas nuevas que agregan carga para vehículos eléctricos", body: "Muchas casas nuevas de Tustin tienen espacio en el panel para un cargador de nivel 2, pero conviene confirmarlo con una evaluación de carga antes de elegir el tamaño del cargador." },
+      { title: "Comunidades con HOA", body: "Algunos barrios necesitan la aprobación de la HOA para trabajos exteriores visibles, como lámparas o equipos en las paredes exteriores. Conviene planificar las ubicaciones y obtener la aprobación antes de empezar." },
     ],
   },
-  "avila-beach": {
-    intro: "Pacific Plains Electric atiende casas y segundas residencias en Avila Beach y el valle de Avila.",
+  irvine: {
+    intro: "Pacific Plains Electric atiende a propietarios, arrendadores y negocios en Irvine, una ciudad planificada de casas nuevas, casas adosadas, condominios y oficinas.",
     considerations: [
-      { title: "Segundas residencias", body: "Las casas que permanecen vacías parte del año pueden tener problemas que nadie nota enseguida, desde un circuito disparado hasta luces exteriores que fallan. Una visita antes de que lleguen los huéspedes los detecta." },
-      { title: "Aire salino y humedad", body: "Las lámparas exteriores, los tomacorrientes y las conexiones del panel cerca del agua se corroen más rápido. Los dispositivos resistentes a la intemperie y las cubiertas para uso continuo duran más." },
-      { title: "Permisos a través del condado", body: "Avila Beach es una zona no incorporada, así que el trabajo eléctrico con permiso se tramita con el condado de San Luis Obispo y no con el departamento de construcción de una ciudad." },
+      { title: "Carga de vehículos eléctricos en casas y condominios", body: "En Irvine hay muchos vehículos eléctricos. En una casa unifamiliar, un cargador de nivel 2 suele depender de la capacidad del panel; en un condominio o casa adosada también puede depender de dónde están el medidor y el estacionamiento y de lo que permita la HOA." },
+      { title: "Aprobaciones de la HOA", body: "Muchas comunidades necesitan la aprobación de la HOA para cambios exteriores visibles. Planificar desde el principio dónde irán las lámparas, el cargador y los equipos mantiene el proyecto en marcha." },
+      { title: "Oficinas y adecuaciones de locales", body: "Las oficinas y los locales comerciales suelen necesitar mejoras de iluminación, circuitos nuevos y conexiones de equipos cuando cambian los inquilinos." },
     ],
   },
-  "morro-bay": {
-    intro: "Pacific Plains Electric ofrece reparación e instalación eléctrica para hogares y negocios en Morro Bay.",
+  fullerton: {
+    intro: "Pacific Plains Electric ofrece reparaciones, mejoras e instalaciones eléctricas para hogares y negocios en Fullerton, desde casas antiguas cerca del centro hasta barrios en las colinas.",
     considerations: [
-      { title: "Niebla, humedad y sal", body: "El aire húmedo de la costa es una de las causas más comunes de tomacorrientes exteriores corroídos, luces exteriores que fallan y dispositivos GFCI que se disparan cuando llueve." },
-      { title: "Casitas antiguas", body: "Muchas casas pequeñas y antiguas tienen pocos circuitos y paneles anticuados. Agregar un electrodoméstico de cocina o un calentador puede bastar para que empiecen a dispararse los interruptores." },
-      { title: "Pequeños negocios", body: "Las tiendas y los restaurantes dependen de la iluminación y de circuitos dedicados para sus equipos. Las reparaciones se pueden programar según el horario del negocio." },
+      { title: "Casas antiguas y cableado original", body: "Muchas casas de Fullerton tienen décadas. Los tomacorrientes de dos patas, los paneles pequeños y los circuitos que se disparan cuando funcionan varios electrodomésticos a la vez son motivos comunes para una visita de diagnóstico." },
+      { title: "Alquileres cerca de las universidades", body: "Con un gran mercado de alquiler alrededor de las universidades, gran parte del trabajo eléctrico aquí son reparaciones entre inquilinos y asegurarse de que los circuitos de alarmas de humo y de cocina funcionen antes de la mudanza." },
+      { title: "Agregar cargas a un panel existente", body: "Los cargadores para vehículos eléctricos, los spas y las bombas de calor son las razones más comunes por las que un panel se queda sin espacio. Una evaluación de carga muestra si necesita una mejora o solo un circuito nuevo." },
     ],
   },
-  atascadero: {
-    intro: "Pacific Plains Electric atiende a propietarios y negocios en Atascadero, incluidos terrenos residenciales grandes y propiedades con talleres y construcciones anexas.",
+  "yorba-linda": {
+    intro: "Pacific Plains Electric atiende a propietarios en Yorba Linda, incluidas casas grandes, propiedades en las colinas y terrenos con piscinas y construcciones anexas.",
     considerations: [
-      { title: "Calor del verano y cargas de refrigeración", body: "Los veranos calurosos tierra adentro hacen que el aire acondicionado y las bombas de calor trabajen mucho. Si las luces bajan cuando arranca el aire acondicionado o los interruptores se disparan en los días calurosos, quizá el panel o el circuito necesiten atención." },
-      { title: "Talleres y construcciones anexas", body: "Los talleres, garajes independientes y graneros suelen necesitar un subpanel y circuitos dedicados para herramientas y equipos." },
-      { title: "Energía de respaldo", body: "Algunas propiedades quieren conectar un generador para los cortes. Debe instalarse con un interruptor de transferencia o un enclavamiento adecuados para que nunca envíe electricidad de regreso a la línea de la compañía eléctrica." },
+      { title: "Cortes preventivos y energía de respaldo", body: "Southern California Edison puede cortar la electricidad en áreas de alto riesgo de incendio durante condiciones climáticas peligrosas, incluidos algunos barrios de las colinas. Un generador conectado con un interruptor de transferencia o un enclavamiento aprobado mantiene lo esencial funcionando de forma segura." },
+      { title: "Piscinas, spas y construcciones anexas", body: "Los equipos de piscina, los spas, los garajes separados y los talleres necesitan circuitos del tamaño adecuado, y algunos requieren su propio subpanel. Se planifican según la distancia y la capacidad disponible del panel principal." },
+      { title: "Cargadores para vehículos eléctricos en casas grandes", body: "Las casas grandes suelen tener espacio para un cargador de nivel 2, pero con piscina, varias unidades de climatización y otras cargas grandes conviene confirmarlo con una evaluación de carga." },
     ],
   },
-  "paso-robles": {
-    intro: "Pacific Plains Electric ofrece servicios eléctricos residenciales y comerciales en Paso Robles, desde casas en el pueblo hasta propiedades rurales y negocios.",
+  "huntington-beach": {
+    intro: "Pacific Plains Electric atiende hogares y negocios en Huntington Beach, donde muchas casas antiguas cerca de la costa se están actualizando para la forma en que se vive hoy.",
     considerations: [
-      { title: "Calor y carga eléctrica", body: "Los veranos largos y calurosos ponen una carga constante en el aire acondicionado, el equipo de la piscina y el panel que los alimenta. Conviene revisar las conexiones sobrecalentadas y los interruptores que se disparan antes de la temporada de más calor." },
-      { title: "Propiedades rurales", body: "Las propiedades fuera del pueblo pueden tener recorridos largos hasta bombas, portones y construcciones anexas, donde la caída de voltaje y las conexiones deterioradas causan fallas intermitentes." },
-      { title: "Comercio y hospitalidad", body: "Las salas de cata, tiendas y oficinas necesitan iluminación confiable y circuitos dedicados para sus equipos, con el trabajo programado según su horario de apertura." },
+      { title: "Aire salino cerca de la playa", body: "El aire de la costa corroe las lámparas exteriores, los tomacorrientes al aire libre, las bases de medidores y las conexiones del panel más rápido que tierra adentro. Las lámparas resistentes a la corrosión y las tapas a prueba de intemperie duran más aquí." },
+      { title: "Paneles pequeños en casas antiguas", body: "Las casas antiguas suelen tener servicios eléctricos más pequeños y menos circuitos de los que necesita un hogar moderno. Los disparos frecuentes de interruptores y las luces que bajan de intensidad indican que el panel o un circuito está sobrecargado." },
+      { title: "Tomacorrientes de dos patas", body: "Los tomacorrientes sin conexión a tierra son comunes en las viviendas antiguas. Se pueden actualizar con una conexión a tierra adecuada o con protección GFCI, según lo que permita el cableado." },
     ],
   },
-  "santa-barbara": {
-    intro: "Pacific Plains Electric ofrece servicios eléctricos residenciales y comerciales en Santa Barbara, desde reparaciones y cableado para remodelaciones en casas antiguas hasta mejoras de panel, cargadores para vehículos eléctricos y energía de respaldo.",
+  "newport-beach": {
+    intro: "Pacific Plains Electric ofrece servicios eléctricos para hogares, alquileres y negocios en Newport Beach, desde casas de playa hasta remodelaciones grandes.",
     considerations: [
-      { title: "Casas antiguas e históricas", body: "Muchas casas de Santa Barbara tienen décadas, y son comunes el cableado original, los paneles pequeños y los tomacorrientes sin conexión a tierra. Las casas en los distritos históricos de la ciudad también pueden requerir revisión de diseño para cambios exteriores visibles, así que conviene planificar desde el principio la ubicación de lámparas y equipos." },
-      { title: "Cortes preventivos y energía de respaldo", body: "Southern California Edison, la compañía eléctrica de la zona, puede cortar la electricidad en áreas de alto riesgo de incendio durante condiciones climáticas peligrosas, incluidas partes de las colinas. Un generador conectado mediante un interruptor de transferencia o un enclavamiento aprobado mantiene lo esencial funcionando sin enviar electricidad de regreso a la línea." },
-      { title: "Aire salino cerca de la costa", body: "Las lámparas exteriores, los tomacorrientes exteriores y las conexiones del panel cerca del agua se corroen más rápido que tierra adentro. Los dispositivos resistentes a la intemperie y las cubiertas para uso continuo duran más." },
+      { title: "Corrosión cerca del agua", body: "Las lámparas exteriores, los tomacorrientes al aire libre y las conexiones del panel cerca del agua se corroen más rápido que tierra adentro. Los dispositivos resistentes a la intemperie y las tapas de uso continuo duran más." },
+      { title: "Remodelaciones y ampliaciones", body: "Las remodelaciones de cocina y de casa completa suelen agregar circuitos, iluminación y equipos para los que el servicio original nunca se dimensionó. Planificar la parte eléctrica desde el principio mantiene el proyecto a tiempo." },
+      { title: "Alquileres y segundas residencias", body: "Los alquileres vacacionales y las segundas residencias necesitan tomacorrientes, iluminación y circuitos de seguridad confiables entre huéspedes, con las reparaciones programadas según las reservas." },
     ],
   },
 };
+

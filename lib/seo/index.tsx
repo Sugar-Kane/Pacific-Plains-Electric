@@ -8,7 +8,7 @@ const SITE = business.siteUrl;
 export const BUSINESS_ID = `${SITE}/#business`;
 export const WEBSITE_ID = `${SITE}/#website`;
 const COUNTY_WIKI =
-  "https://en.wikipedia.org/wiki/San_Luis_Obispo_County,_California";
+  "https://en.wikipedia.org/wiki/Orange_County,_California";
 
 /**
  * Page metadata with a canonical URL and matching Open Graph and Twitter tags.
@@ -97,20 +97,16 @@ export function businessNode() {
     image: SITE + business.ogImage,
     telephone: business.workPhone.e164,
     email: business.email,
-    // A service-area business: no street address is published.
     address: {
       "@type": "PostalAddress",
-      addressRegion: "CA",
-      addressCountry: "US",
+      streetAddress: business.address.street,
+      addressLocality: business.address.city,
+      addressRegion: business.address.region,
+      postalCode: business.address.postalCode,
+      addressCountry: business.address.country,
     },
     areaServed: [
       countyNode,
-      {
-        "@type": "AdministrativeArea",
-        name: "Santa Barbara County",
-        sameAs:
-          "https://en.wikipedia.org/wiki/Santa_Barbara_County,_California",
-      },
       ...publishedAreas.map((a) => ({
         "@type": a.kind === "city" ? "City" : "Place",
         name: `${a.name}, CA`,

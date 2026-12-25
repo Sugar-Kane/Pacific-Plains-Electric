@@ -14,7 +14,8 @@ export default function Footer({ spanish = false }: { spanish?: boolean }) {
         <div className="container footer-grid">
           <div className="footer-about">
             <Brand spanish={spanish} />
-            <p>{spanish ? "Servicios eléctricos residenciales y comerciales en los condados de San Luis Obispo y Santa Barbara, California." : business.description}</p>
+            <p>{spanish ? "Servicios eléctricos residenciales y comerciales en el condado de Orange, California." : business.description}</p>
+            <address className="footer-address">{business.address.display}</address>
             <small>{business.license}</small>
           </div>
           <nav className="footer-col footer-desktop-links" aria-labelledby="footer-services">

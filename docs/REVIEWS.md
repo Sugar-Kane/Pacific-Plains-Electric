@@ -33,7 +33,7 @@ Google Business Profile → **Ask for reviews** → copy the short link. Save it
 >
 > Hi {first name},
 >
-> Thank you for choosing Pacific Plains Electric for your {job}. If you have a couple of minutes, I'd appreciate an honest review on Google. It helps other homeowners in San Luis Obispo County find a local electrician.
+> Thank you for choosing Pacific Plains Electric for your {job}. If you have a couple of minutes, I'd appreciate an honest review on Google. It helps other homeowners in Orange County find a local electrician.
 >
 > {link}
 >

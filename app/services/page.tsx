@@ -16,8 +16,8 @@ import {
   webPageNode,
 } from "@/lib/seo";
 export const metadata = meta(
-  "Electrical Services in SLO County | Pacific Plains Electric",
-  "Residential and commercial electrical services in San Luis Obispo County: troubleshooting, repair, panel upgrades, EV chargers, lighting, and remodel wiring.",
+  "Electrical Services in Orange County | Pacific Plains Electric",
+  "Residential and commercial electrical services in Orange County: troubleshooting, repair, panel upgrades, EV chargers, lighting, and remodel wiring.",
   "/services",
   { absolute: true },
 );
@@ -32,8 +32,8 @@ export default function Page() {
       />
       <PageHero
         eyebrow="Services"
-        title="Electrical services in San Luis Obispo and Santa Barbara counties"
-        description={`${business.name} provides residential and commercial electrical services throughout San Luis Obispo and Santa Barbara counties. Pick a service to request it, or read the details first.`}
+        title="Electrical services in Orange County"
+        description={`${business.name} provides residential and commercial electrical services throughout Orange County. Pick a service to request it, or read the details first.`}
       />
       <section className="section container">
         <h2>What do you need help with?</h2>
@@ -47,8 +47,7 @@ export default function Page() {
       <section className="section container">
         <h2>Where we work</h2>
         <p className="lede">
-          Every service is available throughout San Luis Obispo and Santa
-          Barbara counties.{" "}
+          Every service is available throughout Orange County.{" "}
           <Link href="/service-areas">See all service areas</Link>.
         </p>
         <AreaLinks />

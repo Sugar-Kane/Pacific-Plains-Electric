@@ -10,7 +10,7 @@ export const business = {
   name: "Pacific Plains Electric",
   /** Plain factual description used in schema, llms.txt, and the About page. */
   description:
-    "Pacific Plains Electric is a licensed electrical contractor providing residential and commercial electrical services throughout San Luis Obispo and Santa Barbara counties, California.",
+    "Pacific Plains Electric is a licensed electrical contractor based in Orange, California, providing residential and commercial electrical services throughout Orange County.",
   category: "Electrician",
   owner: "Nicholas Kane",
   license: "CSLB #1162180",
@@ -48,8 +48,17 @@ export const business = {
   bonded: null as boolean | null,
   // TODO(owner): accepted payment methods, e.g. ["Credit card", "Check"].
   paymentMethods: null as string[] | null,
-  serviceArea: "San Luis Obispo and Santa Barbara counties, California",
-  county: "San Luis Obispo County",
+  serviceArea: "Orange County, California",
+  county: "Orange County",
+  /** Business mailing address, shown on the Contact page, in the footer and in schema. */
+  address: {
+    street: "402 South Earlham Street",
+    city: "Orange",
+    region: "CA",
+    postalCode: "92869",
+    country: "US",
+    display: "402 South Earlham Street, Orange, CA 92869",
+  },
   state: "California",
   siteUrl: "https://www.pacificplainselectric.com",
   logoPng: "/brand/logo-512.png",

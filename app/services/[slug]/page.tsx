@@ -53,7 +53,7 @@ export default async function Page({ params }: Props) {
       />
       <PageHero
         crumbs={[{ label: "Services", href: "/services" }, { label: s.name }]}
-        title={`${s.name} in San Luis Obispo County`}
+        title={`${s.name} in Orange County`}
         description={s.description}
       />
       <section className="section container two-column">
@@ -115,7 +115,7 @@ export default async function Page({ params }: Props) {
         <h2>Where we offer {s.name}</h2>
         <p className="lede">
           {business.name} serves {s.audience.toLowerCase()} customers
-          throughout San Luis Obispo and Santa Barbara counties, including:
+          throughout Orange County, including:
         </p>
         <AreaLinks />
       </section>

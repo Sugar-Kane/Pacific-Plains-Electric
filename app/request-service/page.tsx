@@ -4,7 +4,7 @@ import { requestable, findService } from "@/config/content";
 import { metadata as meta } from "@/lib/seo";
 export const metadata = meta(
   "Request Electrical Service",
-  "Request electrical service from Pacific Plains Electric in San Luis Obispo County. Diagnostic visits are $180, and we'll contact you to confirm a time.",
+  "Request electrical service from Pacific Plains Electric in Orange County. Diagnostic visits are $180, and we'll contact you to confirm a time.",
   "/request-service",
 );
 export default async function Page({

@@ -48,7 +48,7 @@ test("Spanish request consent, failure, identical retry and focused confirmation
   await page.getByLabel("Nombre *", { exact: true }).fill("Prueba");
   await page.getByLabel("Apellido *", {exact:true}).fill("Cliente");
   await page.getByLabel("Número de teléfono *", { exact: true }).fill("8055550100");
-  await page.getByLabel("Ciudad o código postal *", { exact: true }).fill("93117");
+  await page.getByLabel("Ciudad o código postal *", { exact: true }).fill("92869");
   await expect(page.locator("#coverage-note")).toContainText("área de servicio");
   await expect(page.getByLabel("Forma de contacto preferida")).toHaveValue("text");
   await page.locator('input[type="checkbox"]').first().check();
