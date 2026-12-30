@@ -48,6 +48,7 @@ type Copy = {
   lessons: { target: string; title: string; meta: string }[];
   journey: {
     title: string; lede: string; back: string; next: string; stepOf: (n: number, total: number) => string;
+    sceneLabel: string; dragHint: string; pause: string; play: string;
     steps: { title: string; body: string }[];
   };
   trip: {
@@ -171,6 +172,10 @@ const en: Copy = {
     back: "Back",
     next: "Next",
     stepOf: (n, total) => `Step ${n} of ${total}`,
+    sceneLabel: "3D view of the power grid, from the power plant to your outlet",
+    dragHint: "Drag to look around",
+    pause: "Pause the moving energy",
+    play: "Show the moving energy",
     steps: [
       { title: "Generation", body: "Power plants, wind farms and solar fields make electricity. In California a large share now comes from solar during the day." },
       { title: "Transmission lines", body: "Tall steel towers carry power long distances at very high voltage, often hundreds of thousands of volts, because high voltage loses less energy along the way." },
@@ -377,6 +382,10 @@ const es: Copy = {
     back: "Atrás",
     next: "Siguiente",
     stepOf: (n, total) => `Paso ${n} de ${total}`,
+    sceneLabel: "Vista 3D de la red eléctrica, de la planta eléctrica a su tomacorriente",
+    dragHint: "Arrastre para mirar alrededor",
+    pause: "Pausar la energía en movimiento",
+    play: "Mostrar la energía en movimiento",
     steps: [
       { title: "Generación", body: "Plantas eléctricas, parques eólicos y campos solares producen electricidad. En California, durante el día, una gran parte viene del sol." },
       { title: "Líneas de transmisión", body: "Torres de acero llevan la electricidad a grandes distancias con un voltaje muy alto, a menudo de cientos de miles de voltios, porque así se pierde menos energía en el camino." },

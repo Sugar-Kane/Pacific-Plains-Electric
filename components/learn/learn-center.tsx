@@ -14,6 +14,7 @@ import {
   TriangleAlert, Tv, UtilityPole, Wind, Zap, Heater, Building2, type LucideIcon,
 } from "lucide-react";
 import HouseCircuit from "./house-circuit";
+import Journey3D from "./journey-3d";
 import { applianceWatts, learnCopy, type ApplianceId, type GearId } from "@/config/learn";
 import type { Language as Lang } from "@/lib/i18n/shared";
 import { Actions } from "@/components/public";
@@ -241,6 +242,16 @@ export default function LearnCenter({ lang = "en" }: { lang?: Lang }) {
           </div>
 
           <Section id="journey" title={t.journey.title} lede={t.journey.lede}>
+            <Journey3D
+              step={stepIndex}
+              title={steps[stepIndex].title}
+              stepLabel={t.journey.stepOf(stepIndex + 1, steps.length)}
+              sceneLabel={t.journey.sceneLabel}
+              hint={t.journey.dragHint}
+              pauseLabel={t.journey.pause}
+              playLabel={t.journey.play}
+              fallback={<StepIcon size={72} strokeWidth={1.3} />}
+            />
             <div className="lc-track" role="tablist" aria-label={t.journey.title} onKeyDown={onStepKey}>
               <span className="lc-track-line" aria-hidden="true"><span style={{ width: `${(stepIndex / (steps.length - 1)) * 100}%` }} /></span>
               {steps.map((s, i) => (
@@ -261,7 +272,6 @@ export default function LearnCenter({ lang = "en" }: { lang?: Lang }) {
               ))}
             </div>
             <div id="lc-step-panel" role="tabpanel" aria-labelledby={`lc-step-${stepIndex}`} className="lc-step-panel">
-              <span className="lc-step-icon" aria-hidden="true"><StepIcon size={44} strokeWidth={1.5} /></span>
               <div>
                 <p className="lc-step-count">{t.journey.stepOf(stepIndex + 1, steps.length)}</p>
                 <h3>{steps[stepIndex].title}</h3>

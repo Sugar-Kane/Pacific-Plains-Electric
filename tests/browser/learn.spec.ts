@@ -132,3 +132,23 @@ test("the Spanish Learn page is translated and fully interactive", async ({ page
   await expect(page.locator("#cost .lc-big strong")).toHaveText("$57.60");
   await expect(page.getByRole("navigation", { name: "Navegación principal" }).getByRole("link", { name: "Aprenda" })).toHaveAttribute("href", "/es/learn");
 });
+
+test("3D journey loads and follows the steps, with a fallback when WebGL is missing", async ({ page }) => {
+  await page.goto("/learn");
+  const journey = page.locator("#journey");
+  await journey.scrollIntoViewIfNeeded();
+  const stage = journey.locator(".lc-3d");
+  await expect(stage).toHaveClass(/is-(ready|failed)/, { timeout: 20000 });
+  await expect(stage.locator(".lc-3d-chip")).toContainText("Generation");
+  await journey.getByRole("button", { name: "Next" }).click();
+  await expect(stage.locator(".lc-3d-chip")).toContainText("Transmission lines");
+  await expect(stage.getByRole("img", { name: /^3D view of the power grid.*: Transmission lines$/ })).toBeVisible();
+  if (await stage.evaluate((el) => el.classList.contains("is-ready"))) {
+    await expect(stage.locator("canvas")).toHaveCount(1);
+    const pause = stage.getByRole("button", { name: "Pause the moving energy" });
+    await pause.click();
+    await expect(stage.getByRole("button", { name: "Show the moving energy" })).toHaveAttribute("aria-pressed", "true");
+  } else {
+    await expect(stage.locator(".lc-3d-fallback svg")).toBeVisible();
+  }
+});

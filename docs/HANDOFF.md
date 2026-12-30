@@ -179,3 +179,13 @@ See `VERIFICATION.md` for what was actually exercised. A passed local test is no
 ## Learn page
 
 `/learn` (and `/es/learn`) is an interactive guide to home electricity for customers, linked as **Learn** in the main menu. Its layout ideas (topic sidebar, an interactive scene beside a parts list, numbered lessons on a line, step-by-step calculators with big result readouts) were inspired by hazpower.com; the drawings, wording and code are original. Content and typical appliance wattages live in `config/learn.ts` (English and Spanish together), the page in `components/learn/`, and its styles in `app/learn.css`. It explains how things work and when to call an electrician; it is deliberately not a how-to for electrical work. Browser tests: `tests/browser/learn.spec.ts`.
+
+### 3D power journey (Learn page)
+"How power reaches your home" shows an original low-poly 3D model built in code with three.js
+(`components/learn/journey-scene.ts`, hosted by `journey-3d.tsx`): solar field and gas plant,
+lattice transmission towers, a fenced substation, distribution poles with a can transformer, and a
+cut-away house with meter, panel, wiring, outlet and ceiling light. Each step flies the camera to
+that stop; the energized path glows amber up to the current step with pulses moving along it.
+three.js loads only when the section nears the screen and renders only while visible. Reduced
+motion cuts between views and stops the pulses; without WebGL the step icon shows instead.
+Camera stops are the `VIEWS` array at the top of `journey-scene.ts`.
