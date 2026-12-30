@@ -45,6 +45,7 @@ ${business.description} The business is owned by ${business.owner} and licensed 
 - [About](${url}/about): the business, owner, license, and how it works
 - [Request service](${url}/request-service): online service request form
 - [Contact](${url}/contact): phone, text, email, and hours
+- [Learn](${url}/learn): how home electricity works, with interactive lessons and calculators
 - [FAQ](${url}/faq): common questions
 
 ## Services

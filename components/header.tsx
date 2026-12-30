@@ -12,6 +12,7 @@ export const navigation = [
   ["Services", "/services"],
   ["About", "/about"],
   ["Service Area", "/service-areas"],
+  ["Learn", "/learn"],
 ] as const;
 let themeFadeTimer: number | undefined;
 /** Re-render when the theme attribute on <html> changes (set before hydration by the layout's theme script). */
@@ -24,7 +25,7 @@ export default function Header({ spanish = false }: { spanish?: boolean }) {
   const [open, setOpen] = useState(false);
   const path = usePathname();
   const local = (url: string) => spanish ? (url === "/" ? "/es" : "/es" + url) : url;
-  const labels: Record<string, string> = { Services: "Servicios", About: "Nosotros", "Service Area": "Área de servicio" };
+  const labels: Record<string, string> = { Services: "Servicios", About: "Nosotros", "Service Area": "Área de servicio", Learn: "Aprenda" };
   const current = (url: string) => (path.startsWith(local(url)) ? "page" : undefined);
   // Lights on = light theme. The server can't know the visitor's theme, so it
   // renders "on"; the lever's position itself comes from CSS on data-theme.
