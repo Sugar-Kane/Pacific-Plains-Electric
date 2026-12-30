@@ -120,7 +120,7 @@ test("Spanish pages have the same sections, links and FAQs as English", async ({
       inputs: document.querySelectorAll("main input:not([type=hidden]), main select, main textarea").length,
     }));
   };
-  const paths = ["/", "/services", "/contact", "/faq", "/service-areas", "/about", "/request-service",
+  const paths = ["/", "/services", "/contact", "/faq", "/learn", "/service-areas", "/about", "/request-service",
     ...services.map((s) => "/services/" + s.slug), ...publishedAreas.map((a) => "/service-areas/" + a.slug)];
   for (const path of paths) {
     expect(await shape(path === "/" ? "/es" : "/es" + path), path).toEqual(await shape(path));

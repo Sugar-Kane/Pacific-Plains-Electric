@@ -1,3 +1,4 @@
+import LearnCenter from "./learn/learn-center";
 import Link from "next/link";
 import { ArrowRight, Check, TriangleAlert, Landmark, Phone, MessageCircle, Mail, Clock, ArrowUpRight, MapPin } from "lucide-react";
 import HeroBeach from "./hero-beach";
@@ -22,7 +23,7 @@ import { diagnosticEs } from "@/lib/i18n/shared";
  * components/public.tsx with lang="es". Content comes from config/content-es.ts.
  */
 export const spanishTitles: Record<string, string> = {
-  "/": "Electricista en el condado de Orange", "/services": "Servicios eléctricos", "/about": "Sobre Pacific Plains Electric", "/contact": "Contáctenos", "/service-areas": "Áreas de servicio", "/request-service": "Solicitar servicio eléctrico", "/faq": "Preguntas frecuentes", "/privacy": "Aviso de privacidad", "/terms": "Términos del sitio web", "/accessibility": "Accesibilidad",
+  "/": "Electricista en el condado de Orange", "/services": "Servicios eléctricos", "/about": "Sobre Pacific Plains Electric", "/contact": "Contáctenos", "/service-areas": "Áreas de servicio", "/request-service": "Solicitar servicio eléctrico", "/faq": "Preguntas frecuentes", "/learn": "Aprenda cómo funciona la electricidad en casa", "/privacy": "Aviso de privacidad", "/terms": "Términos del sitio web", "/accessibility": "Accesibilidad",
 };
 const L = "es" as const;
 /** Kept for other modules that import it. */
@@ -183,6 +184,7 @@ export function SpanishPage({ path, service }: { path: string; service?: string 
       <ContactCTA lang={L} />
     </>;
   }
+  if (path === "/learn") return <><LearnCenter lang="es" /><ContactCTA lang={L} /></>;
   if (path === "/faq") return <>
     <PageHero lang={L} eyebrow="Preguntas frecuentes" title="Preguntas frecuentes" description="Precios, área de servicio, citas y cómo comunicarse con nosotros." />
     <div className="container"><section className="content-narrow"><FaqList lang={L} />

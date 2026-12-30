@@ -1,5 +1,5 @@
 export type Language = "en" | "es";
-export const translatedPaths = ["/", "/services", "/about", "/contact", "/service-areas", "/request-service", "/faq", "/privacy", "/terms", "/accessibility"];
+export const translatedPaths = ["/", "/services", "/about", "/contact", "/service-areas", "/request-service", "/faq", "/learn", "/privacy", "/terms", "/accessibility"];
 export function hasSpanish(path: string) {
   return translatedPaths.includes(path) || path.startsWith("/services/") || path.startsWith("/service-areas/");
 }
